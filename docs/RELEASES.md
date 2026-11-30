@@ -1,16 +1,24 @@
 # イーライ Releases & Revisions
 
+This file records the released voicebanks and the contents of each release.
+
 ## Generation 1 — イーライ
 
-The original voicebank and the starting point of the project. It remains preserved as the first recorded form of the voice.
+The original Japanese CVVC voicebank.
 
+- Subbank: `_C4` — C1–B7
 - [Character profile](../iirai.html)
 - [GitHub release](https://github.com/ilyaminineli/Iirai/releases/tag/%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4)
 - [BowlRoll distribution](https://bowlroll.net/file/349204)
 
 ## Generation 2 — 茜音イーライ
 
-The established second generation. Its released bank provides three pitch layers (A3 / F3 / C3), improved pronunciation and an expanded expressive workflow.
+The second-generation Japanese CVVC voicebank.
+
+- `_A3` — G#3–B7
+- `_F3` — D#3–G3
+- `_C3` — C1–D3
+- Three pitch layers, improved pronunciation and an OpenUtau setup.
 
 - [Character profile](../akane-iirai.html)
 - [GitHub release](https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4)
@@ -18,41 +26,35 @@ The established second generation. Its released bank provides three pitch layers
 
 ## Generation 3 — 茜音イーライ・暁
 
-**Status: RELEASED · v3.0**
+**Status: RELEASED · v3.0 · 2026-10-05**
 
-The third generation is now the current released stage of the same voicebank line.
+The v3.0 package includes:
 
-The release includes:
 - cleaned and rechecked existing material;
-- new append / expression recordings;
-- additional extras and non-lyrical material;
+- additional append and expression recordings;
+- extra non-lyrical material;
 - repaired or expanded aliases where needed;
 - updated OpenUtau / UTAU configuration;
-- fixed comparison phrases for regression testing;
-- release documentation;
-- a generation-specific visual presentation.
+- comparison phrases for regression checks;
+- release documentation and checksums;
+- the Generation 3 visual design.
+
+Subbanks:
+
+- `_C4` — A#3–B7
+- `_G3` — G3–A3
+- `_F3` — D3–F#3
+- `_C3` — C1–C#3
 
 - [Character profile](../akane-iirai-akatsuki.html)
 - [GitHub Release — v3.0](https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%BB%E6%9A%81)
 - [BowlRoll distribution](https://bowlroll.net/file/361799)
 - [Release archive](https://github.com/ilyaminineli/Iirai/releases)
 
-## Development philosophy
-
-A new generation does not erase the previous one. The voicebank grows by accumulating new ways to hear and use the same creative project.
-
 ## Revision numbering
 
-### 1.x — maintenance
+- **1.x:** maintenance and compatibility fixes for the original generation.
+- **2.x:** maintenance and expansion of the second generation.
+- **3.x:** releases for 茜音イーライ・暁.
 
-Compatibility and repair releases within an established generation.
-
-### 2.x — major expansion
-
-Substantial expansion of an established generation.
-
-### 3.x — 暁 generation
-
-The recording and presentation stage represented by **茜音イーライ・暁 v3.0**.
-
-Earlier releases remain archived and usable while Generation 3 becomes the current reference.
+Earlier releases remain in the archive. Use the release-specific page and files for each version.

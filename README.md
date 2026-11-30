@@ -4,13 +4,13 @@ Official repository for the **イーライ** voicebank family by **Ilya Minin (E
 
 > **Stay Determined.**
 
-The project is a continuously growing voicebank line:
+The repository contains three released voicebanks:
 
 - **イーライ (Iirai)** — Generation 1, the original voicebank.
 - **茜音イーライ (Akane Iirai)** — Generation 2, the established expanded CVVC release.
 - **茜音イーライ・暁 (Akane Iirai · Akatsuki)** — Generation 3, **v3.0**, now released with expanded CVVC coverage, additional samples and consonant material, and generation-specific visual design.
 
-Each generation records another stage of the same voicebank's development. Earlier generations remain part of the archive rather than being replaced.
+Each release is kept separately, with its own recordings, artwork and download links.
 
 ## Official Website
 
@@ -57,6 +57,19 @@ The Generation 3 documentation is published as **v3.0**. Distribution is kept wi
 - [Terms of Use](TERMS.md)
 - [Generation Manifest](metadata/generations.json)
 
+## Subbank layouts
+
+| Generation | Subbank | Range |
+|---|---|---|
+| イーライ | `_C4` | C1–B7 |
+| 茜音イーライ | `_A3` | G#3–B7 |
+| 茜音イーライ | `_F3` | D#3–G3 |
+| 茜音イーライ | `_C3` | C1–D3 |
+| 茜音イーライ・暁 | `_C4` | A#3–B7 |
+| 茜音イーライ・暁 | `_G3` | G3–A3 |
+| 茜音イーライ・暁 | `_F3` | D3–F#3 |
+| 茜音イーライ・暁 | `_C3` | C1–C#3 |
+
 ## Current released voicebank — 茜音イーライ・暁
 
 | Property | Official value |
@@ -68,7 +81,7 @@ The Generation 3 documentation is published as **v3.0**. Distribution is kept wi
 | Language | Japanese |
 | Recording method | CVVC |
 | Encoding | Romaji-encoded, CVVC aliased |
-| Subbanks | _C4 / _G3 / _F3 / _C3 |
+| Subbanks and ranges | `_C4` A#3–B7 / `_G3` G3–A3 / `_F3` D3–F#3 / `_C3` C1–C#3 |
 | Ranges | A#3–B7 / G3–A3 / D3–F#3 / C1–C#3 |
 | Sample format | 44.1kHz / 16-bit |
 | Approx. sample size | ~500MB |
@@ -84,7 +97,7 @@ The release also includes additional samples and consonant releases, with Moresa
 **Character Design:** Schenchik  
 **OTO / Technical:** eikton
 
-The three generations document a continuous evolution of the voicebank and character rather than separate unrelated projects.
+The three generations are part of one voicebank line. Each has its own recordings, artwork and release history.
 
 ## Repository Structure
 

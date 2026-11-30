@@ -1,38 +1,35 @@
 # イーライ Voicebank Line — Documentation
 
-Canonical documentation for the growing three-generation イーライ voicebank family.
+This folder contains the project manual, technical specifications, usage notes, character profile, version history and media archive.
 
-## Generations
+## Releases
 
-- `GEN 1` — **イーライ**: original voicebank and starting point.
-- `GEN 2` — **茜音イーライ**: released second generation with a more feminine and queer expression.
-- `GEN 3` — **茜音イーライ・暁**: released v3.0 generation with cleaned samples, new appends and extras, updated configuration, and a finalized visual design.
+- **GEN 1 — イーライ (Iirai):** original Japanese CVVC voicebank.
+- **GEN 2 — 茜音イーライ (Akane Iirai):** three-subbank Japanese CVVC release.
+- **GEN 3 — 茜音イーライ・暁 (Akane Iirai · Akatsuki):** released as v3.0.
 
-## Website profiles
+All three releases remain available. Their recordings and subbank ranges are listed separately in VOICEBANK.md.
 
-The repository now presents the Markdown character/specification material through localized website pages:
+## Website pages
 
-- `iirai.html` — Generation 1 character and voice profile
-- `akane-iirai.html` — Generation 2 character and voice profile
-- `akane-iirai-akatsuki.html` — Generation 3 character and voice profile
-- `character.html` — three-generation character gateway with profile buttons
-- `technical.html` — localized technical specification
-- `usage.html` — localized usage guide
-- `terms.html` — localized terms page
-- `music.html` — localized responsive media archive
+- `../iirai.html` — Generation 1 profile
+- `../akane-iirai.html` — Generation 2 profile
+- `../akane-iirai-akatsuki.html` — Generation 3 profile
+- `../character.html` — character overview
+- `../technical.html` — technical specification
+- `../usage.html` — usage guide
+- `../music.html` — media archive
 
 ## Source documents
 
-- `MANUAL.md` — official manual reference and creative context
-- `VOICEBANK.md` — canonical technical specification
-- `USAGE.md` — UTAU/OpenUtau usage guide
-- `CHARACTER.md` — current character identity, design development and voice-provider context
-- `VERSIONS.md` — generation history and the evolution of the voicebank
-- `MEDIA.md` — published songs, demos and community works
-- `RELEASES.md` — current development roadmap and future revisions
+- `MANUAL.md` — project manual and character notes
+- `VOICEBANK.md` — subbanks, ranges and technical details
+- `USAGE.md` — UTAU/OpenUtau setup notes
+- `CHARACTER.md` — character profile and voice-provider context
+- `VERSIONS.md` — release history
+- `MEDIA.md` — published works and source links
+- `RELEASES.md` — release contents and version numbering
 
-The website pages are a presentation layer over these Markdown source documents. The Markdown files remain useful for GitHub readers, editing and archival purposes.
+The HTML pages provide English and Japanese versions of the public information. The Markdown files are maintained here for GitHub readers and editing.
 
-The real voice provider, Ilya Minin (Eli), identifies as non-binary and is finding a place between genders. The later generations increasingly reflect that movement toward a more androgynous, queer, feminine/fluid expression.
-
-Machine-readable generation metadata lives in `metadata/generations.json`.
+Machine-readable release information is stored in `../metadata/generations.json`.

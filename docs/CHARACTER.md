@@ -1,58 +1,40 @@
 # イーライ Voicebank Line — Character
 
-## Core identity
-
-The イーライ voicebank line is a single creative project that keeps growing through new recordings, new expression and new visual forms.
+## The three versions
 
 - **Generation 1:** イーライ (Iirai)
 - **Generation 2:** 茜音イーライ (Akane Iirai)
 - **Generation 3:** 茜音イーライ・暁 (Akane Iirai · Akatsuki)
 
-Each generation remains a valid part of the project's history.
+The three releases share one voicebank and character lineage. Earlier versions remain available with their own recordings, artwork and release history.
 
-## A voice that keeps changing
+## Voice and presentation
 
-The voice has developed together with its real voice provider, **Ilya Minin (Eli)**. The original イーライ emerged from a more masculine vocal and visual position. With 茜音イーライ, the voice and character moved toward a softer, more feminine and less convention-bound expression.
+The original イーライ voicebank and design had a more masculine presentation. 茜音イーライ moved toward a softer, more feminine and queer presentation. 暁 keeps the character fluid and androgynous, with a more theatrical design and additional recorded material.
 
-暁 continues that direction further. The third generation is intentionally more expressive and more comfortable occupying space outside conventional masculine/feminine categories.
+The character's presentation reflects the voice provider's own non-binary identity and changing self-expression. Ilya Minin (Eli) has described looking for a place between genders; the character is not required to settle into one fixed presentation.
 
-This is growth, not replacement. Earlier forms remain part of the same voicebank family and continue to have their own recordings, artwork and release history.
+## Visual details
 
-## Voice provider and self-expression
+茜音イーライ and 暁 are scruffy, bright-eyed tinkerers. Their designs use oversized scissors, tools, patched garments and mechanical details. 怪人ハサミ (Kaijin Hasami, “Scissor Kaijin”) is the character's nickname. The character is playful and talkative, with fast, rambling speech and glitched laughter.
 
-The real voice provider, Ilya Minin (Eli), has come to understand himself as non-binary and is consciously finding a place between genders. The character's development follows that personal artistic discovery: moving away from a masculine origin that no longer feels representative, toward a more androgynous, fluid and personally comfortable form of expression.
-
-The voicebank is also a record of that process. Its changing timbre and presentation are allowed to reflect changes in self-understanding without forcing the character into one permanent presentation.
-
-## Visual identity
-
-The visual language develops with each generation. Earlier イーライ material establishes the original form; 茜音イーライ introduces a softer and more expressive presentation; 暁 pushes the silhouette further into playful, theatrical and deliberately ambiguous territory.
-
-The current 暁 artwork is the released generation-specific icon and visual presentation.
-
-## Personality
-
-Hyperactive, talkative and playful on the surface, with fast rambling speech and glitched laughter. The singing voice is warm, bass-leaning and textured, while later generations increasingly explore clearer upper-register expression and a wider palette of vocal colour.
+The scissors and editing metaphors belong to the character's fiction. They should not be carried into ordinary interface labels or technical instructions.
 
 ## Likes
 
-Forgotten drafts, abandoned prototypes, strange tools, half-finished songs, messy project folders, bass-heavy mixes, chant-like patterns, call-and-response vocals, children's games, late-night debugging, glitched laughter, strange fashion details and accidental DAW time skips.
+Forgotten drafts, abandoned prototypes, strange tools, half-finished songs, messy project folders, bass-heavy mixes, chant-like patterns, call-and-response vocals, children's games such as かごめかごめ, late-night debugging, glitched laughter, unusual fashion details and accidental DAW time skips.
 
 ## Dislikes
 
-Awkward silence, over-polished corporate production, permanent deletion, rigid expectations about how a voice or person is supposed to present, rigid workflows, unexplained folder changes, broken paths, deadlines that kill experimentation and being treated as a preset rather than a collaborator.
+Awkward silences, over-polished corporate production, permanent deletion, rigid expectations about how a voice or person should present, rigid workflows, unexplained folder changes, broken paths, deadlines that kill experimentation and being treated as a preset rather than a collaborator.
 
 ## Relationships
 
 - ネラミ (Nerami): deep-sea companion who gathers his edit scraps.
 - Fond of Kasane Teto and vFlower.
 
-## Read each generation
+## Profiles
 
-- [イーライ — Generation 1 profile](../iirai.html)
-- [茜音イーライ — Generation 2 profile](../akane-iirai.html)
-- [茜音イーライ・暁 — Generation 3 profile](../akane-iirai-akatsuki.html)
-
-## Historical note
-
-The family is a continuous voicebank lineage. The later generations do not erase the earlier ones; they show how the same voice project, character and creator have continued to develop over time.
+- [イーライ — Generation 1](../iirai.html)
+- [茜音イーライ — Generation 2](../akane-iirai.html)
+- [茜音イーライ・暁 — Generation 3](../akane-iirai-akatsuki.html)

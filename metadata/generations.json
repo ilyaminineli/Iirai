@@ -9,7 +9,10 @@
       "asset_directory": "assets/character/イーライ",
       "profile": "iirai.html",
       "github_release": "https://github.com/ilyaminineli/Iirai/releases/tag/%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4",
-      "bowlroll": "https://bowlroll.net/file/349204"
+      "bowlroll": "https://bowlroll.net/file/349204",
+      "subbanks": {
+        "_C4": "C1-B7"
+      }
     },
     {
       "name": "茜音イーライ",
@@ -19,7 +22,12 @@
       "asset_directory": "assets/character/茜音イーライ",
       "profile": "akane-iirai.html",
       "github_release": "https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4",
-      "bowlroll": "https://bowlroll.net/file/350273"
+      "bowlroll": "https://bowlroll.net/file/350273",
+      "subbanks": {
+        "_A3": "G#3-B7",
+        "_F3": "D#3-G3",
+        "_C3": "C1-D3"
+      }
     },
     {
       "name": "茜音イーライ・暁",

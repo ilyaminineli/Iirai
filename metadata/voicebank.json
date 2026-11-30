@@ -7,26 +7,59 @@
     "name": "茜音イーライ・暁",
     "romanized_name": "Akane Iirai · Akatsuki",
     "generation": 3,
-    "status": "in_development",
-    "design_status": "placeholder"
+    "status": "released",
+    "design_status": "final",
+    "version": "v3.0",
+    "subbanks": {
+      "_C4": "A#3-B7",
+      "_G3": "G3-A3",
+      "_F3": "D3-F#3",
+      "_C3": "C1-C#3"
+    }
   },
   "previous_version": "イーライ (Iirai)",
   "status": "released",
-  "engine": ["UTAU", "OpenUtau"],
+  "engine": [
+    "UTAU",
+    "OpenUtau"
+  ],
   "language": "Japanese",
   "recording_method": "CVVC",
   "encoding": "Romaji",
-  "pitches": ["A3", "F3", "C3"],
-  "range": "G#3-D3",
+  "pitches": [
+    "A3",
+    "F3",
+    "C3"
+  ],
+  "range": "G#3-B7 / D#3-G3 / C1-D3",
   "optimum_bpm": "70-120",
-  "genres": ["dark pop", "industrial", "experimental"],
-  "features": ["consonant clarity", "high end", "bass", "more feminine and queer expression"],
-  "recommended": ["TIPS", "Moresampler", "WORLDLINE-R", "wavtool4vcv"],
+  "genres": [
+    "dark pop",
+    "industrial",
+    "experimental"
+  ],
+  "features": [
+    "consonant clarity",
+    "high end",
+    "bass",
+    "more feminine and queer expression"
+  ],
+  "recommended": [
+    "TIPS",
+    "Moresampler",
+    "WORLDLINE-R",
+    "wavtool4vcv"
+  ],
   "creator": "Ilya Minin (Eli)",
   "voice_provider": "Ilya Minin (Eli)",
   "voice_provider_gender_identity": "non-binary",
   "voice_provider_expression_context": "The voicebank's later generations follow the provider's movement away from a masculine origin toward an androgynous, queer and fluid place between genders.",
   "illustrator": "Schenchik",
   "oto_technical": "eikton",
-  "source_of_truth": "docs/MANUAL.md"
+  "source_of_truth": "docs/MANUAL.md",
+  "subbanks": {
+    "_A3": "G#3-B7",
+    "_F3": "D#3-G3",
+    "_C3": "C1-D3"
+  }
 }

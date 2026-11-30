@@ -1,40 +1,46 @@
 # イーライ Voicebank Line — Voicebank Specification
 
-This is the canonical technical overview of the イーライ voicebank family. The project is developed as a continuous voicebank line whose recordings, expression and presentation grow from one generation to the next.
+Technical reference for the three released Japanese CVVC voicebanks. Subbank labels and ranges below are taken from the release information.
 
-## Generation 1 — イーライ
+## Generation 1 — イーライ (Iirai)
 
-The original Japanese UTAU voicebank and the starting point of the project.
+- Engine: UTAU / OpenUtau-compatible
+- Language: Japanese
+- Recording method: CVVC
+- Encoding: Romaji CVVC
+- Subbank: `_C4`
+- Range: C1–B7
 
 - [Character profile](../iirai.html)
 - [GitHub release](https://github.com/ilyaminineli/Iirai/releases/tag/%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4)
 - [BowlRoll distribution](https://bowlroll.net/file/349204)
 
-## Generation 2 — 茜音イーライ
+## Generation 2 — 茜音イーライ (Akane Iirai)
 
-The established second generation with expanded Japanese CVVC material.
-
-- Pitches: A3 / F3 / C3
-- Optimum BPM: 70–120
 - Engine: UTAU / OpenUtau
-- Recording method: Japanese CVVC
+- Language: Japanese
+- Recording method: CVVC
 - Encoding: Romaji-encoded, CVVC aliased
+- Optimum BPM: 70–120
+- Subbanks and ranges:
+  - `_A3` — G#3–B7
+  - `_F3` — D#3–G3
+  - `_C3` — C1–D3
+- Recommended resamplers: TIPS, Moresampler, WORLDLINE-R and wavtool4vcv
 
 - [Character profile](../akane-iirai.html)
 - [GitHub release](https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4)
 - [BowlRoll distribution](https://bowlroll.net/file/350273)
 
-## Generation 3 — 茜音イーライ・暁
+## Generation 3 — 茜音イーライ・暁 (Akane Iirai · Akatsuki)
 
 **Released as v3.0.**
 
-### Technical specification
-
 - Engine: UTAU / OpenUtau
 - Language: Japanese
-- Recording method: Japanese CVVC
+- Recording method: CVVC
 - Encoding: Romaji-encoded, CVVC aliased
-- Subbanks:
+- Subbanks and ranges:
   - `_C4` — A#3–B7
   - `_G3` — G3–A3
   - `_F3` — D3–F#3
@@ -42,41 +48,28 @@ The established second generation with expanded Japanese CVVC material.
 - Sample format: 44.1kHz / 16-bit
 - Approximate sample size: ~500MB
 - Additional samples and consonant releases
-- Moresampler expressions: Breathiness, Tension, Growl, etc.
-- Recommended resamplers: Moresampler, TIPS, WORLDLINE-R
+- Moresampler expressions: Breathiness, Tension and Growl
+- Recommended resamplers: Moresampler, TIPS and WORLDLINE-R
 - Recommended bass setup: `g-30 MG40 Mb20`
-
-The Generation 3 release is intended for expressive Japanese vocal synthesis with natural consonant blending and a broader expressive palette.
 
 - [Character profile](../akane-iirai-akatsuki.html)
 - [GitHub Release — v3.0](https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%BB%E6%9A%81)
 - [BowlRoll distribution](https://bowlroll.net/file/361799)
 - [Release archive](https://github.com/ilyaminineli/Iirai/releases)
 
-## Character / Credits
+## Moresampler expression controls
 
-- Presentation: Fluid / androgynous
-- Pronouns: he/him
-- Creator: Ilya Minin (Eli)
-- Voice Provider: Ilya Minin (Eli)
-- Illustrator: Schenchik
+- Velocity (0–200): consonant strength
+- Gender (-100 to 100): formant shift
+- Tone Shift (-36 to 36): pitch selection
+- Breathiness (0–100): added noise
+- Tension (-200 to 200): voice strength
+- Growl (0–100): guttural effect
+
+## Credits
+
+- Creator / Voice Provider: Ilya Minin (Eli)
+- Character Design: Schenchik
 - OTO / Technical: eikton
 
-The progression from イーライ to 茜音イーライ and then to 暁 is documented as continuous development of the same voicebank line.
-
-## Moresampler expressions
-
-- Velocity (0–200): Consonant strength
-- Gender (-100 to 100): Formant shift (deep/light)
-- Tone Shift (-36 to 36): Pitch selection
-- Breathiness (0–100): Added noise
-- Tension (-200 to 200): Voice strength
-- Growl (0–100): Guttural effect
-
-## Voicebank characteristics
-
-The family is built around a warm, textured core with increasing access to expressive and upper-register material as the generations develop. Generation 3 broadens the available recording and expression options while preserving the lineage of the earlier voices.
-
-## Canonical source
-
-For released technical values, use the current generation-specific voicebank manual and release documentation. Historical information for Generation 1 and Generation 2 remains part of the archive.
+Use each generation's own subbank layout. Do not apply the later layouts to the archived releases.

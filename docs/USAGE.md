@@ -1,60 +1,56 @@
 # Usage Guide
 
-## The voicebank line
+This guide lists the released banks, their subbanks and the available setup notes.
 
-The イーライ project is a growing Japanese CVVC voicebank family:
+## Generation 1 — イーライ
 
-- **イーライ** — Generation 1, the original bank.
-- **茜音イーライ** — Generation 2, the released expanded form with a more feminine and queer vocal/character expression.
-- **茜音イーライ・暁** — Generation 3, released as v3.0 with cleaned samples, new appends and extras.
+The original Japanese CVVC voicebank has one subbank:
 
-- [Character profile](../akane-iirai-akatsuki.html)
-- [GitHub Release](https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%BB%E6%9A%81)
-- [BowlRoll](https://bowlroll.net/file/361799)
-
-Each generation is part of the same lineage and can be understood as a different stage of the voice's growth.
-
-- [Read all three generation profiles](../character.html)
-
-## Current released bank — 茜音イーライ
-
-茜音イーライ is a Japanese CVVC voicebank with three pitches: A3, F3 and C3.
-
-- Encoding: Romaji
-- Alias format: CVVC
-- Optimum BPM: 70–120
-- Primary recommendation: TIPS for bass preservation
-- Other recommendations: Moresampler, WORLDLINE-R, wavtool4vcv
-
-The bank keeps a warm, bass-leaning core while offering clearer upper-register material and improved phoneme clarity compared with the original form.
-
-- [Character profile](../akane-iirai.html)
-- [GitHub release](https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4)
-- [BowlRoll](https://bowlroll.net/file/350273)
-
-## Original — イーライ
-
-For the original recording and distribution:
+- `_C4` — C1–B7
 
 - [Character profile](../iirai.html)
 - [GitHub release](https://github.com/ilyaminineli/Iirai/releases/tag/%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4)
 - [BowlRoll](https://bowlroll.net/file/349204)
 
-## Released — 茜音イーライ・暁
+## Generation 2 — 茜音イーライ
+
+Japanese CVVC, Romaji-encoded, with CVVC aliases.
+
+| Subbank | Range |
+|---|---|
+| `_A3` | G#3–B7 |
+| `_F3` | D#3–G3 |
+| `_C3` | C1–D3 |
+
+- Optimum BPM: 70–120
+- TIPS is the primary recommendation when preserving the warm low register is important.
+- Moresampler, WORLDLINE-R and wavtool4vcv are also listed as recommended tools.
+
+- [Character profile](../akane-iirai.html)
+- [GitHub release](https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4)
+- [BowlRoll](https://bowlroll.net/file/350273)
+
+## Generation 3 — 茜音イーライ・暁
+
+Released as v3.0. The bank uses Japanese CVVC with Romaji-encoded aliases.
+
+| Subbank | Range |
+|---|---|
+| `_C4` | A#3–B7 |
+| `_G3` | G3–A3 |
+| `_F3` | D3–F#3 |
+| `_C3` | C1–C#3 |
+
+The release includes additional samples and consonant releases. Moresampler expressions documented for this release include Breathiness, Tension and Growl.
+
+- Recommended resamplers: Moresampler, TIPS and WORLDLINE-R
+- Recommended bass setup: `g-30 MG40 Mb20`
+- Sample format: 44.1kHz / 16-bit
+- Approximate sample size: ~500MB
 
 - [Character profile](../akane-iirai-akatsuki.html)
-- [GitHub Release](https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%BB%E6%9A%81)
+- [GitHub Release — v3.0](https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%BB%E6%9A%81)
 - [BowlRoll](https://bowlroll.net/file/361799)
-
-暁 is released as v3.0. The release includes cleaned and rechecked material, additional appends and extras, and the updated configuration documented for the current generation.
-
-The current visual assets include the released Generation 3 icon.
-
-- [Character profile](../akane-iirai-akatsuki.html)
-
-## Recommended use
-
-The current bank is designed for expressive phrasing and is especially suited to fast or rambling lines, chant-like sections and subtle glitched ad-libs. Its warm low register can provide texture, while the clearer upper range can remain present in dense arrangements.
 
 ## Moresampler expressions
 
@@ -65,12 +61,8 @@ The current bank is designed for expressive phrasing and is especially suited to
 - Tension: -200 to 200
 - Growl: 0–100
 
-See `VOICEBANK.md` or [the localized technical page](../technical.html) for the meaning of each parameter.
+See [the technical specification](../technical.html) for the parameter descriptions.
 
-## Expression and identity
+## Examples
 
-The later generations intentionally allow more feminine, queer, fluid and gender-nonconforming expression. This is part of the project's artistic development alongside the real voice provider's non-binary self-understanding and movement toward a place between genders.
-
-## Future examples
-
-Reserved for UST/USTX examples, phonemizer notes, tuning examples, pronunciation tests and troubleshooting.
+This section is reserved for UST/USTX examples, phonemizer notes, tuning examples, pronunciation tests and troubleshooting.
