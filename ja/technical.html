@@ -1,1 +1,104 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>技術仕様 — イーライ Voicebank Line</title><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../language-switcher.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=BIZ+UDMincho&display=swap" rel="stylesheet"></head><body><header class="site-header"><div class="site-header-inner"><a class="site-title-link" href="index.html">茜音イーライ・暁 <span class="site-subtitle">TECHNICAL SPECIFICATION</span></a></div></header><nav aria-label="メインナビゲーション"><a href="index.html">ホーム</a><a href="info.html">ラインナップ</a><a href="character.html">キャラクター</a><a href="history.html">履歴</a><a href="music.html">音楽</a><a class="active" href="resources.html">リソース</a><a href="download.html">ダウンロード</a><a class="language-switcher" href="../technical.html" lang="en"><span class="lang-current">日本語</span><span class="lang-divider">/</span><span class="lang-other">EN</span></a></nav><main><section class="page-intro"><p class="eyebrow">RESOURCE · TECHNICAL</p><h1>ボイスバンク<span>技術仕様</span></h1><p class="lead">公開済み第2世代の仕様と、第3世代・暁の公開仕様をまとめています。</p></section><section class="paper-section"><div class="section-heading"><span>01</span><h2>イーライ · 第1世代</h2></div><table class="spec-table"><tr><th>エンジン</th><td>UTAU / OpenUtau互換</td></tr><tr><th>言語</th><td>日本語</td></tr><tr><th>録音</th><td>CVVC</td></tr><tr><th>表記</th><td>ローマ字CVVC</td></tr><tr><th>サブバンク</th><td>_C4</td></tr><tr><th>音域</th><td>C1–B7</td></tr></table></section><section class="paper-section"><div class="section-heading"><span>02</span><h2>茜音イーライ · 第2世代</h2></div><table class="spec-table"><tr><th>エンジン</th><td>UTAU / OpenUtau</td></tr><tr><th>言語</th><td>日本語</td></tr><tr><th>録音</th><td>CVVC</td></tr><tr><th>表記</th><td>ローマ字表記 / CVVCエイリアス</td></tr><tr><th>サブバンクと音域</th><td>_A3: G#3–B7<br>_F3: D#3–G3<br>_C3: C1–D3</td></tr><tr><th>推奨テンポ</th><td>70–120</td></tr><tr><th>ジャンル</th><td>Dark pop / Industrial / Experimental</td></tr><tr><th>推奨ツール</th><td>TIPS / Moresampler / WORLDLINE-R / wavtool4vcv</td></tr></table></section><section class="paper-section"><div class="section-heading"><span>03</span><h2>Moresampler表現コントロール</h2></div><div class="expression-grid"><div><b>Velocity</b><span>0–200 · 子音の強さ</span></div><div><b>Gender</b><span>-100–100 · フォルマント移動</span></div><div><b>Tone Shift</b><span>-36–36 · ピッチ選択</span></div><div><b>Breathiness</b><span>0–100 · ノイズ付加</span></div><div><b>Tension</b><span>-200–200 · 声の強さ</span></div><div><b>Growl</b><span>0–100 · しゃがれ効果</span></div></div></section><section class="paper-section"><div class="section-heading"><span>04</span><h2>茜音イーライ・暁 · 第3世代</h2></div><p>暁は2026年10月5日にv3.0として公開されました。</p><table class="spec-table"><tr><th>サブバンクと音域</th><td>_C4: A#3–B7<br>_G3: G3–A3<br>_F3: D3–F#3<br>_C3: C1–C#3</td></tr><tr><th>サンプル形式</th><td>44.1kHz / 16-bit</td></tr><tr><th>容量の目安</th><td>約500MB</td></tr><tr><th>推奨リサンプラー</th><td>Moresampler / TIPS / WORLDLINE-R</td></tr><tr><th>低音向け設定</th><td><code>g-30 MG40 Mb20</code></td></tr></table><p>追加サンプルと子音素材、Breathiness・Tension・GrowlなどのMoresampler表現コントロールを収録しています。</p><span class="status-badge">公開済み</span></section><section><div class="section-heading"><span>05</span><h2>原本ドキュメント</h2></div><div class="button-row"><a class="button" href="../docs/VOICEBANK.md">Markdown仕様書 ↗</a><a class="button button-quiet" href="../docs/MANUAL.md">マニュアル ↗</a></div></section></main><footer><div class="footer_container"><p>© 2026 イーライ voicebank line · eli_lab</p></div></footer></body></html>
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="イーライ、茜音イーライ、茜音イーライ・暁のリリース別技術仕様とサブバンク音域。">
+<title>技術仕様 — イーライ Voicebank Line</title>
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../language-switcher.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDMincho&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="site-header"><div class="site-header-inner"><a class="site-title-link" href="index.html">茜音イーライ・暁 <span class="site-subtitle">TECHNICAL SPECIFICATION · RELEASE RECORDS</span></a></div></header>
+<nav aria-label="メインナビゲーション">
+<a href="index.html">ホーム</a><a href="info.html">ラインナップ</a><a href="character.html">キャラクター</a><a href="history.html">履歴</a><a href="music.html">音楽</a><a href="resources.html" class="active">リソース</a><a href="download.html">ダウンロード</a>
+<a class="language-switcher" href="../technical.html" lang="en"><span class="lang-current">日本語</span><span class="lang-divider">/</span><span class="lang-other">EN</span></a>
+</nav>
+<main>
+<section class="page-intro">
+<p class="eyebrow">RELEASE DOCUMENTATION</p>
+<h1>ボイスバンク<span>技術仕様</span></h1>
+<p class="lead">3世代それぞれでサブバンク構成と配布パッケージが異なります。使用する世代の表を確認してください。</p>
+</section>
+
+<section class="paper-section">
+<div class="section-heading"><span>01</span><h2>第1世代 — イーライ (Iirai)</h2></div>
+<table class="spec-table">
+<tr><th>リリース</th><td>v1.5 · 2026-03-02</td></tr>
+<tr><th>言語</th><td>日本語</td></tr>
+<tr><th>エンジン</th><td>UTAU（OpenUtau用セットアップを同梱）</td></tr>
+<tr><th>録音方式</th><td>CVVC</td></tr>
+<tr><th>サブバンク</th><td><code>_C4</code></td></tr>
+<tr><th>音域</th><td>C1–B7</td></tr>
+<tr><th>配布パッケージ</th><td><code>JPN.v_1.5.zip</code></td></tr>
+<tr><th>ZIPサイズ</th><td>38,271,335 bytes</td></tr>
+<tr><th>リリースノート</th><td>詳細マニュアル、Breath素材の追加、音源フォルダの整理、OpenUtau用セットアップ、Moresampler設定</td></tr>
+</table>
+<p><a class="button" href="https://github.com/ilyaminineli/Iirai/releases/tag/%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4" target="_blank" rel="noopener">v1.5リリース ↗</a> <a class="button button-quiet" href="https://bowlroll.net/file/349204" target="_blank" rel="noopener">BowlRoll ↗</a> <a class="button button-quiet" href="iirai.html">プロフィール →</a></p>
+</section>
+
+<section class="paper-section">
+<div class="section-heading"><span>02</span><h2>第2世代 — 茜音イーライ (Akane Iirai)</h2></div>
+<table class="spec-table">
+<tr><th>リリース</th><td>2026-03-13</td></tr>
+<tr><th>言語</th><td>日本語</td></tr>
+<tr><th>エンジン</th><td>UTAU / OpenUtau</td></tr>
+<tr><th>録音方式</th><td>CVVC</td></tr>
+<tr><th>サブバンク _A3</th><td>G#3–B7</td></tr>
+<tr><th>サブバンク _F3</th><td>D#3–G3</td></tr>
+<tr><th>サブバンク _C3</th><td>C1–D3</td></tr>
+<tr><th>推奨テンポ</th><td>70–120 BPM <span class="caption">以前の技術資料に記載。リリースノートには記載されていません。</span></td></tr>
+<tr><th>配布パッケージ</th><td><code>Akane_Iirai_JPN.zip</code></td></tr>
+<tr><th>ZIPサイズ</th><td>105,058,603 bytes</td></tr>
+<tr><th>リリースノート</th><td>3つのピッチラベル（_A3、_F3、_C3）、発音とアクセントの改善、リサンプラー、OpenUtau用セットアップ、Moresampler設定</td></tr>
+</table>
+<p><a class="button" href="https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4" target="_blank" rel="noopener">第2世代リリース ↗</a> <a class="button button-quiet" href="https://bowlroll.net/file/350273" target="_blank" rel="noopener">BowlRoll ↗</a> <a class="button button-quiet" href="akane-iirai.html">プロフィール →</a></p>
+</section>
+
+<section class="paper-section">
+<div class="section-heading"><span>03</span><h2>第3世代 — 茜音イーライ・暁 (Akatsuki)</h2></div>
+<table class="spec-table">
+<tr><th>リリース</th><td>v3.0 · 2026-10-05</td></tr>
+<tr><th>言語</th><td>日本語</td></tr>
+<tr><th>エンジン</th><td>UTAU / OpenUtau</td></tr>
+<tr><th>録音方式</th><td>日本語CVVC</td></tr>
+<tr><th>表記</th><td>ローマ字エンコード · CVVCエイリアス</td></tr>
+<tr><th>サブバンク _C4</th><td>A#3–B7</td></tr>
+<tr><th>サブバンク _G3</th><td>G3–A3</td></tr>
+<tr><th>サブバンク _F3</th><td>D3–F#3</td></tr>
+<tr><th>サブバンク _C3</th><td>C1–C#3</td></tr>
+<tr><th>サンプル形式</th><td>44.1kHz / 16-bit</td></tr>
+<tr><th>音源容量の目安</th><td>約500MB <span class="caption">v3.0世代マニフェストに記録された値。</span></td></tr>
+<tr><th>配布パッケージ</th><td><code>AkaneIiraiAkatsuki.zip</code></td></tr>
+<tr><th>ZIPサイズ</th><td>139,705,502 bytes</td></tr>
+<tr><th>推奨リサンプラー</th><td>Moresampler / TIPS / WORLDLINE-R</td></tr>
+<tr><th>低音向け設定</th><td><code>g-30 MG40 Mb20</code></td></tr>
+<tr><th>リリースノート</th><td>4つのピッチラベル、追加サンプルと子音素材、リサンプラー、OpenUtau用セットアップ、Moresampler設定</td></tr>
+</table>
+<p>v3.0タグの<code>metadata/generations.json</code>にも同じ4つのサブバンク音域、サンプル形式、音源容量の目安、推奨リサンプラー、低音向け設定が記録されています。ZIPサイズは圧縮ファイルの容量であり、音源容量の目安とは別の値です。</p>
+<p><a class="button" href="https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%BB%E6%9A%81" target="_blank" rel="noopener">暁 v3.0リリース ↗</a> <a class="button button-quiet" href="https://bowlroll.net/file/361799" target="_blank" rel="noopener">BowlRoll ↗</a> <a class="button button-quiet" href="akane-iirai-akatsuki.html">プロフィール →</a></p>
+</section>
+
+<section class="paper-section">
+<div class="section-heading"><span>04</span><h2>Moresampler表現コントロール</h2></div>
+<div class="expression-grid">
+<div><b>Velocity</b><span>0–200 · 子音の強さ</span></div>
+<div><b>Gender</b><span>-100–100 · フォルマント移動</span></div>
+<div><b>Tone Shift</b><span>-36–36 · ピッチ選択</span></div>
+<div><b>Breathiness</b><span>0–100 · ノイズ付加</span></div>
+<div><b>Tension</b><span>-200–200 · 声の強さ</span></div>
+<div><b>Growl</b><span>0–100 · しゃがれ効果</span></div>
+</div>
+<p class="caption">これらの範囲はプロジェクトの技術資料に記載されています。各リリースにMoresampler設定が含まれることはリリースノートで確認できますが、全パラメータの挙動が世代間で同一とは限りません。</p>
+</section>
+
+<section class="paper-section">
+<div class="section-heading"><span>05</span><h2>出典と確認上の注意</h2></div>
+<p>GitHubのリリース情報から、配布ファイル名、ZIPサイズ、公開日、リリースノートを確認できます。第3世代の音域はv3.0タグに含まれるマニフェストにも記録されています。第1・第2世代の音域は、プロジェクト管理者が確認した仕様であり、各リリースノートにはすべての音域端点が記載されていません。</p>
+<p>第2世代のタグに含まれるREADMEには「Single pitch」とありますが、同じリリースのノートには3つのピッチラベルが記載されています。また、古い技術資料の集約レンジ<code>G#3–D3</code>も誤りです。この2つの旧記述は現在の仕様として使用しません。</p>
+<p>音源ZIPはリリース添付ファイルであり、このリポジトリのGit管理ファイルには含まれていません。このページはサンプル、エイリアス、<code>oto.ini</code>の全項目を個別検査済みとするものではありません。</p>
+<p><a href="../docs/VOICEBANK.md">正本Markdown仕様書 ↗</a> · <a href="../docs/RELEASES.md">リリース記録 ↗</a></p>
+</section>
+</main>
+<footer><div class="footer_container"><p>© 2026 イーライ Voicebank Line · eli_lab</p></div></footer>
+</body></html>

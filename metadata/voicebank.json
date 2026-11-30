@@ -3,21 +3,6 @@
   "romanized_name": "Akane Iirai",
   "voicebank_line": "イーライ",
   "generation": 2,
-  "next_generation": {
-    "name": "茜音イーライ・暁",
-    "romanized_name": "Akane Iirai · Akatsuki",
-    "generation": 3,
-    "status": "released",
-    "design_status": "final",
-    "version": "v3.0",
-    "subbanks": {
-      "_C4": "A#3-B7",
-      "_G3": "G3-A3",
-      "_F3": "D3-F#3",
-      "_C3": "C1-C#3"
-    }
-  },
-  "previous_version": "イーライ (Iirai)",
   "status": "released",
   "engine": [
     "UTAU",
@@ -26,12 +11,17 @@
   "language": "Japanese",
   "recording_method": "CVVC",
   "encoding": "Romaji",
-  "pitches": [
-    "A3",
-    "F3",
-    "C3"
-  ],
-  "range": "G#3-B7 / D#3-G3 / C1-D3",
+  "subbanks": {
+    "_A3": "G#3-B7",
+    "_F3": "D#3-G3",
+    "_C3": "C1-D3"
+  },
+  "release": {
+    "published_at": "2026-03-13",
+    "asset": "Akane_Iirai_JPN.zip",
+    "asset_size_bytes": 105058603,
+    "release_url": "https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4"
+  },
   "optimum_bpm": "70-120",
   "genres": [
     "dark pop",
@@ -52,14 +42,46 @@
   ],
   "creator": "Ilya Minin (Eli)",
   "voice_provider": "Ilya Minin (Eli)",
-  "voice_provider_gender_identity": "non-binary",
-  "voice_provider_expression_context": "The voicebank's later generations follow the provider's movement away from a masculine origin toward an androgynous, queer and fluid place between genders.",
   "illustrator": "Schenchik",
   "oto_technical": "eikton",
-  "source_of_truth": "docs/MANUAL.md",
-  "subbanks": {
-    "_A3": "G#3-B7",
-    "_F3": "D#3-G3",
-    "_C3": "C1-D3"
-  }
+  "next_generation": {
+    "name": "茜音イーライ・暁",
+    "romanized_name": "Akane Iirai · Akatsuki",
+    "generation": 3,
+    "version": "v3.0",
+    "status": "released",
+    "design_status": "final",
+    "language": "Japanese",
+    "recording_method": "CVVC",
+    "encoding": "Romaji-encoded; CVVC-aliased",
+    "subbanks": {
+      "_C4": "A#3-B7",
+      "_G3": "G3-A3",
+      "_F3": "D3-F#3",
+      "_C3": "C1-C#3"
+    },
+    "sample_format": "44.1kHz/16-bit",
+    "approximate_sample_size": "~500MB",
+    "recommended_resamplers": [
+      "Moresampler",
+      "TIPS",
+      "WORLDLINE-R"
+    ],
+    "bass_setup": "g-30 MG40 Mb20",
+    "release": {
+      "published_at": "2026-10-05",
+      "asset": "AkaneIiraiAkatsuki.zip",
+      "asset_size_bytes": 139705502,
+      "release_url": "https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%BB%E6%9A%81"
+    }
+  },
+  "previous_generation": {
+    "name": "イーライ",
+    "romanized_name": "Iirai",
+    "generation": 1,
+    "subbanks": {
+      "_C4": "C1-B7"
+    }
+  },
+  "source_of_truth": "docs/VOICEBANK.md"
 }

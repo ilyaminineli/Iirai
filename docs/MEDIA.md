@@ -1,52 +1,93 @@
 # イーライ Voicebank Line — Media Archive
 
-This page lists published works and community covers that use the イーライ voicebanks. The video links are preserved below. Where the repository does not contain a title or credits, the entry is marked as incomplete instead of being guessed.
+Published works are listed from their YouTube video titles, descriptions, publication dates and credits. Teaser Shorts are not listed as separate works when a full-length video for the same release exists.
 
-## Generation 1 — イーライ
+## Generation 1 — イーライ (Iirai)
 
-### Title and credits not recorded
+### かごめかごめ (Kagome Kagome)
 
+- **Published:** 2025-12-01
+- **Video:** https://youtu.be/Z5YlhWNQC58
 - **Voicebank:** イーライ (Iirai)
-- **YouTube:** https://youtu.be/Z5YlhWNQC58
+- **Music / Video:** Ilya Minin (Eli)
+- **Voicebank retuning:** Eikton
+- **Original song:** Traditional Japanese children's game song
+- **Format:** Experimental UTAU interpretation / technical demonstration
 
-The repository identifies this as a published work using the original voicebank. Its title, publication date and additional credits are not recorded here.
+The video's description identifies this as an experimental interpretation of the traditional song, made as a technical demonstration for the original Iirai voicebank.
 
-- [Character profile](../iirai.html)
-- [GitHub release](https://github.com/ilyaminineli/Iirai/releases/tag/%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4)
-- [BowlRoll](https://bowlroll.net/file/349204)
+## Generation 2 — 茜音イーライ (Akane Iirai)
 
-## Generation 2 — 茜音イーライ
+### だれかの声 (Someone's Voice)
 
-### Sea Shanty — Wellerman (Japanese)
+- **Published:** 2026-07-04
+- **Video:** https://youtu.be/TJROlmgboT8
+- **Voice:** 茜音イーライ (Akane Iirai)
+- **Music / Lyrics:** Ilya Minin (Eli)
+- **Format:** Original UTAU song / experimental electronic music
 
-- **Voices:** タキスマナ (Takismana) + 茜音イーライ (Akane Iirai)
-- **YouTube:** https://youtu.be/eGvrAAnUAbI
+### 子供の空 (Child's Sky)
 
-A community cover featuring both voicebanks.
+- **Published:** 2026-07-09
+- **Video:** https://youtu.be/T4N2ELKcowI
+- **Voices:** 重音テト (Kasane Teto) and 茜音イーライ (Akane Iirai)
+- **Music / Art / Video:** Ilya Minin (Eli)
+- **Format:** Original UTAU audiovisual work
 
-### Other links — titles and credits not recorded
+### 二十歳 (In Her 20-s)
 
-The following links are listed as works using the second-generation voicebank. The repository does not currently contain their titles, publication dates or full credits.
+- **Published:** 2026-07-16
+- **Video:** https://youtu.be/OcFF8Med9fQ
+- **Voice:** 茜音イーライ (Akane Iirai)
+- **Music / Art / Video:** Ilya Minin (Eli)
+- **Format:** Original UTAU / experimental video art
 
-- https://youtu.be/wpBQbRItMnc
-- https://youtu.be/OcFF8Med9fQ
-- https://youtu.be/T4N2ELKcowI
-- https://youtu.be/TJROlmgboT8
+## Generation 3 — 茜音イーライ・暁 (Akane Iirai · Akatsuki)
 
-- [Character profile](../akane-iirai.html)
-- [GitHub release](https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4)
-- [BowlRoll](https://bowlroll.net/file/350273)
+### 落ちる (Falling)
 
-## Generation 3 — 茜音イーライ・暁
+- **Published:** 2026-10-05
+- **Video:** https://youtu.be/T50f0zznDXk
+- **Voicebank:** 茜音イーライ・暁 (Akane Iirai · Akatsuki)
+- **Video / Art / Production:** Ilya Minin (Eli)
+- **Voicebank setup / retouching:** Eikton
+- **Engine:** UTAUV
+- **Format:** Original UTAU song / official video
 
-No public works using 暁 are listed in this archive yet.
+This is the Generation 3 introduction song, published on the day the v3.0 voicebank was released.
 
-- [Character profile](../akane-iirai-akatsuki.html)
+### 指切りげんまん (Yubikiri Genman)
 
-## Archive records
+- **Published:** 2026-10-31
+- **Video:** https://youtu.be/8JsnPTdw2Gk
+- **Voicebank:** 茜音イーライ・暁 (Akane Iirai · Akatsuki)
+- **Music / MV:** Ilya Minin (Eli)
+- **Format:** Original UTAU song using the four lines of the traditional Japanese children's rhyme
 
-When adding a work, record its title, publication date, creators and credits, voicebank generation, version or append, the voicebank's role and source URL. Related artwork or release posts can be linked when available.
+## Multi-bank works and collaborations
 
-The archive can include demos, original songs, covers, MVs, UST/USTX examples and alternate mixes.
+### ウェラマン (Wellerman) — Japanese UTAU cover
 
-- [Open the Music archive](../music.html)
+- **Published:** 2026-05-25
+- **Video:** https://youtu.be/eGvrAAnUAbI
+- **Voices:** タキスマナ (Takismana) and 茜音イーライ (Akane Iirai)
+- **Dance / Visuals:** Takismana
+- **Original:** Traditional sea shanty
+
+The video is published on the Takismana Chronicles channel. Its description credits the live dance and visuals to Takismana; it does not provide a separate music-arrangement credit.
+
+### 山は覚えている (The Mountain Remembers)
+
+- **Published:** 2026-08-18
+- **Video:** https://youtu.be/wpBQbRItMnc
+- **UTAU voicebanks:** 茜音イーライ (Akane Iirai), 友人 (Eugene) and タキスマナ (Takismana)
+- **Music / Sound Design / Video Concept / Editing:** Ilya Minin (Eli)
+- **Format:** Experimental audiovisual work using field recordings and material from a journey around Mount Fuji and the Fuji Five Lakes
+
+This is a multi-bank work, not an Akane Iirai solo recording. The video description lists all three voicebanks but does not assign individual passages to each one.
+
+## Archive scope
+
+The archive includes full-length works that explicitly credit a voicebank in the description. Promotional Shorts are omitted when they only announce or preview a full-length entry. A work using more than one voicebank is listed under “Multi-bank works and collaborations” rather than being presented as a solo generation release.
+
+- [Open the website Music archive](../music.html)

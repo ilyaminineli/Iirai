@@ -1,1 +1,104 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Technical Specification — イーライ Voicebank Line</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="language-switcher.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=BIZ+UDMincho&display=swap" rel="stylesheet"></head><body><header class="site-header"><div class="site-header-inner"><a class="site-title-link" href="index.html">茜音イーライ・暁 <span class="site-subtitle">TECHNICAL SPECIFICATION</span></a></div></header><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="info.html">Lineup</a><a href="iirai.html">Character</a><a href="history.html">History</a><a href="music.html">Music</a><a href="resources.html" class="active">Resources</a><a href="download.html">Download</a><a class="language-switcher" href="ja/technical.html" lang="ja"><span class="lang-current">EN</span><span class="lang-divider">/</span><span class="lang-other">日本語</span></a></nav><main><section class="page-intro"><p class="eyebrow">RESOURCE · TECHNICAL</p><h1>Voicebank<span>specification</span></h1><p class="lead">Current released specifications for Generation 2 and Generation 3 暁.</p></section><section class="paper-section"><div class="section-heading"><span>01</span><h2>イーライ · Generation 1</h2></div><table class="spec-table"><tr><th>Engine</th><td>UTAU / OpenUtau-compatible</td></tr><tr><th>Language</th><td>Japanese</td></tr><tr><th>Recording</th><td>CVVC</td></tr><tr><th>Encoding</th><td>Romaji CVVC</td></tr><tr><th>Subbank</th><td>_C4</td></tr><tr><th>Range</th><td>C1–B7</td></tr></table></section><section class="paper-section"><div class="section-heading"><span>02</span><h2>茜音イーライ · Generation 2</h2></div><table class="spec-table"><tr><th>Engine</th><td>UTAU / OpenUtau</td></tr><tr><th>Language</th><td>Japanese</td></tr><tr><th>Recording</th><td>CVVC</td></tr><tr><th>Encoding</th><td>Romaji-encoded / CVVC aliased</td></tr><tr><th>Subbanks & ranges</th><td>_A3: G#3–B7<br>_F3: D#3–G3<br>_C3: C1–D3</td></tr><tr><th>Optimum BPM</th><td>70–120</td></tr><tr><th>Genres</th><td>Dark pop / Industrial / Experimental</td></tr><tr><th>Recommended</th><td>TIPS / Moresampler / WORLDLINE-R / wavtool4vcv</td></tr></table></section><section class="paper-section"><div class="section-heading"><span>03</span><h2>Moresampler expression controls</h2></div><div class="expression-grid"><div><b>Velocity</b><span>0–200 · consonant strength</span></div><div><b>Gender</b><span>-100–100 · formant shift</span></div><div><b>Tone Shift</b><span>-36–36 · pitch selection</span></div><div><b>Breathiness</b><span>0–100 · added noise</span></div><div><b>Tension</b><span>-200–200 · voice strength</span></div><div><b>Growl</b><span>0–100 · guttural effect</span></div></div></section><section class="paper-section"><div class="section-heading"><span>04</span><h2>茜音イーライ・暁 · Generation 3</h2></div><table class="spec-table"><tr><th>Status</th><td>Released · v3.0</td></tr><tr><th>Engine</th><td>UTAU / OpenUtau</td></tr><tr><th>Language</th><td>Japanese</td></tr><tr><th>Recording</th><td>CVVC</td></tr><tr><th>Encoding</th><td>Romaji-encoded / CVVC aliased</td></tr><tr><th>Subbanks & ranges</th><td>_C4: A#3–B7<br>_G3: G3–A3<br>_F3: D3–F#3<br>_C3: C1–C#3</td></tr><tr><th>Sample format</th><td>44.1kHz / 16-bit</td></tr><tr><th>Approx. size</th><td>~500MB</td></tr><tr><th>Recommended resamplers</th><td>Moresampler / TIPS / WORLDLINE-R</td></tr><tr><th>Bass setup</th><td><code>g-30 MG40 Mb20</code></td></tr></table><p>Released material includes additional samples and consonant releases, with Moresampler expressions such as Breathiness, Tension and Growl supported by the documented workflow.</p><div class="status-badge">RELEASED · v3.0</div></section><section><div class="section-heading"><span>05</span><h2>Source documents</h2></div><div class="button-row"><a class="button" href="docs/VOICEBANK.md">Open Markdown specification ↗</a><a class="button button-quiet" href="docs/MANUAL.md">Open manual reference ↗</a></div></section></main><footer><div class="footer_container"><p>© 2026 イーライ voicebank line · eli_lab</p></div></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Release-specific technical specifications and subbank ranges for Iirai, Akane Iirai and Akane Iirai · Akatsuki.">
+<title>Technical Specification — イーライ Voicebank Line</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="language-switcher.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDMincho&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="site-header"><div class="site-header-inner"><a class="site-title-link" href="index.html">茜音イーライ・暁 <span class="site-subtitle">TECHNICAL SPECIFICATION · RELEASE RECORDS</span></a></div></header>
+<nav aria-label="Main navigation">
+<a href="index.html">Home</a><a href="info.html">Lineup</a><a href="iirai.html">Character</a><a href="history.html">History</a><a href="music.html">Music</a><a href="resources.html" class="active">Resources</a><a href="download.html">Download</a>
+<a class="language-switcher" href="ja/technical.html" lang="ja"><span class="lang-current">EN</span><span class="lang-divider">/</span><span class="lang-other">日本語</span></a>
+</nav>
+<main>
+<section class="page-intro">
+<p class="eyebrow">RELEASE DOCUMENTATION</p>
+<h1>Voicebank<span>technical specification</span></h1>
+<p class="lead">The three generations have separate subbank layouts and release packages. Check the generation label before using a range or configuration.</p>
+</section>
+
+<section class="paper-section">
+<div class="section-heading"><span>01</span><h2>Generation 1 — イーライ (Iirai)</h2></div>
+<table class="spec-table">
+<tr><th>Release</th><td>v1.5 · 2026-03-02</td></tr>
+<tr><th>Language</th><td>Japanese</td></tr>
+<tr><th>Engine</th><td>UTAU; an OpenUtau-ready setup is included</td></tr>
+<tr><th>Recording</th><td>CVVC</td></tr>
+<tr><th>Subbank</th><td><code>_C4</code></td></tr>
+<tr><th>Range</th><td>C1–B7</td></tr>
+<tr><th>Release package</th><td><code>JPN.v_1.5.zip</code></td></tr>
+<tr><th>ZIP size</th><td>38,271,335 bytes</td></tr>
+<tr><th>Release notes</th><td>Detailed manual, added Breath sample, organized voicebank contents, OpenUtau setup and Moresampler configurations</td></tr>
+</table>
+<p><a class="button" href="https://github.com/ilyaminineli/Iirai/releases/tag/%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4" target="_blank" rel="noopener">Open v1.5 release ↗</a> <a class="button button-quiet" href="https://bowlroll.net/file/349204" target="_blank" rel="noopener">BowlRoll ↗</a> <a class="button button-quiet" href="iirai.html">Profile →</a></p>
+</section>
+
+<section class="paper-section">
+<div class="section-heading"><span>02</span><h2>Generation 2 — 茜音イーライ (Akane Iirai)</h2></div>
+<table class="spec-table">
+<tr><th>Release</th><td>2026-03-13</td></tr>
+<tr><th>Language</th><td>Japanese</td></tr>
+<tr><th>Engine</th><td>UTAU / OpenUtau</td></tr>
+<tr><th>Recording</th><td>CVVC</td></tr>
+<tr><th>Subbank _A3</th><td>G#3–B7</td></tr>
+<tr><th>Subbank _F3</th><td>D#3–G3</td></tr>
+<tr><th>Subbank _C3</th><td>C1–D3</td></tr>
+<tr><th>Recommended tempo</th><td>70–120 BPM <span class="caption">From the earlier project technical notes; not stated in the release notes.</span></td></tr>
+<tr><th>Release package</th><td><code>Akane_Iirai_JPN.zip</code></td></tr>
+<tr><th>ZIP size</th><td>105,058,603 bytes</td></tr>
+<tr><th>Release notes</th><td>Three pitch labels (_A3, _F3, _C3), improved pronunciation and accent, included resamplers, OpenUtau setup and refined Moresampler configurations</td></tr>
+</table>
+<p><a class="button" href="https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4" target="_blank" rel="noopener">Open Generation 2 release ↗</a> <a class="button button-quiet" href="https://bowlroll.net/file/350273" target="_blank" rel="noopener">BowlRoll ↗</a> <a class="button button-quiet" href="akane-iirai.html">Profile →</a></p>
+</section>
+
+<section class="paper-section">
+<div class="section-heading"><span>03</span><h2>Generation 3 — 茜音イーライ・暁 (Akatsuki)</h2></div>
+<table class="spec-table">
+<tr><th>Release</th><td>v3.0 · 2026-10-05</td></tr>
+<tr><th>Language</th><td>Japanese</td></tr>
+<tr><th>Engine</th><td>UTAU / OpenUtau</td></tr>
+<tr><th>Recording</th><td>Japanese CVVC</td></tr>
+<tr><th>Encoding</th><td>Romaji-encoded · CVVC-aliased</td></tr>
+<tr><th>Subbank _C4</th><td>A#3–B7</td></tr>
+<tr><th>Subbank _G3</th><td>G3–A3</td></tr>
+<tr><th>Subbank _F3</th><td>D3–F#3</td></tr>
+<tr><th>Subbank _C3</th><td>C1–C#3</td></tr>
+<tr><th>Sample format</th><td>44.1kHz / 16-bit</td></tr>
+<tr><th>Approximate sample size</th><td>~500MB <span class="caption">Figure recorded in the v3.0 generation manifest.</span></td></tr>
+<tr><th>Release package</th><td><code>AkaneIiraiAkatsuki.zip</code></td></tr>
+<tr><th>ZIP size</th><td>139,705,502 bytes</td></tr>
+<tr><th>Recommended resamplers</th><td>Moresampler / TIPS / WORLDLINE-R</td></tr>
+<tr><th>Bass setup</th><td><code>g-30 MG40 Mb20</code></td></tr>
+<tr><th>Release notes</th><td>Four pitch labels, additional samples and consonants, included resamplers, OpenUtau setup and refined Moresampler configurations</td></tr>
+</table>
+<p>The v3.0 tag's <code>metadata/generations.json</code> records the same four subbank ranges, sample format, approximate bank size, recommended resamplers and bass setup. The ZIP size above is the compressed download size, not the approximate bank size.</p>
+<p><a class="button" href="https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%BB%E6%9A%81" target="_blank" rel="noopener">Open Akatsuki v3.0 release ↗</a> <a class="button button-quiet" href="https://bowlroll.net/file/361799" target="_blank" rel="noopener">BowlRoll ↗</a> <a class="button button-quiet" href="akane-iirai-akatsuki.html">Profile →</a></p>
+</section>
+
+<section class="paper-section">
+<div class="section-heading"><span>04</span><h2>Moresampler controls</h2></div>
+<div class="expression-grid">
+<div><b>Velocity</b><span>0–200 · consonant strength</span></div>
+<div><b>Gender</b><span>-100 to 100 · formant shift</span></div>
+<div><b>Tone Shift</b><span>-36 to 36 · pitch selection</span></div>
+<div><b>Breathiness</b><span>0–100 · added noise</span></div>
+<div><b>Tension</b><span>-200 to 200 · voice strength</span></div>
+<div><b>Growl</b><span>0–100 · guttural effect</span></div>
+</div>
+<p class="caption">These ranges are listed in the project technical documentation. Release notes confirm that Moresampler configurations are included, but do not describe the full behaviour of every parameter in each generation.</p>
+</section>
+
+<section class="paper-section">
+<div class="section-heading"><span>05</span><h2>Source notes and known conflicts</h2></div>
+<p>The release pages provide the attached package names, ZIP sizes, publication dates and release-note contents. The Generation 3 ranges are also present in the machine-readable manifest committed with the v3.0 tag. The Generation 1 and Generation 2 range endpoints are the maintainer-confirmed project map; their release notes do not enumerate every endpoint.</p>
+<p>The Generation 2 README bundled in its release tag contains a “Single pitch” statement. This conflicts with that release's notes, which list three pitch labels. An older family-level specification also recorded the incorrect aggregate range <code>G#3–D3</code>. Neither legacy statement is used here.</p>
+<p>The downloadable voicebank ZIPs are release attachments rather than files tracked in this repository. This page does not claim an independent per-file audit of samples, aliases or <code>oto.ini</code> contents.</p>
+<p><a href="docs/VOICEBANK.md">Canonical Markdown specification ↗</a> · <a href="docs/RELEASES.md">Release record ↗</a></p>
+</section>
+</main>
+<footer><div class="footer_container"><p>© 2026 イーライ Voicebank Line · eli_lab</p></div></footer>
+</body></html>

@@ -12,7 +12,13 @@
       "bowlroll": "https://bowlroll.net/file/349204",
       "subbanks": {
         "_C4": "C1-B7"
-      }
+      },
+      "version": "v1.5",
+      "release_date": "2026-03-02",
+      "release_asset": "JPN.v_1.5.zip",
+      "release_asset_size_bytes": 38271335,
+      "release_ref": "f4b9fa7499a2343896129dbffa5e4c2efeca29ab",
+      "subbank_range_source": "Maintainer-confirmed project map; release notes do not enumerate range endpoints."
     },
     {
       "name": "茜音イーライ",
@@ -27,7 +33,12 @@
         "_A3": "G#3-B7",
         "_F3": "D#3-G3",
         "_C3": "C1-D3"
-      }
+      },
+      "release_date": "2026-03-13",
+      "release_asset": "Akane_Iirai_JPN.zip",
+      "release_asset_size_bytes": 105058603,
+      "release_ref": "ade0a86bd338d3f51ca23474bd003314ec50db1b",
+      "subbank_range_source": "Maintainer-confirmed project map; the release notes confirm three pitch labels."
     },
     {
       "name": "茜音イーライ・暁",
@@ -58,7 +69,12 @@
       ],
       "bass_setup": "g-30 MG40 Mb20",
       "github_release": "https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%BB%E6%9A%81",
-      "bowlroll": "https://bowlroll.net/file/361799"
+      "bowlroll": "https://bowlroll.net/file/361799",
+      "release_date": "2026-10-05",
+      "release_asset": "AkaneIiraiAkatsuki.zip",
+      "release_asset_size_bytes": 139705502,
+      "release_ref": "c77e8badbcb03d15c713cf68f513364fb72b79fc",
+      "subbank_range_source": "Recorded in metadata/generations.json at the v3.0 release tag."
     }
   ]
 }
