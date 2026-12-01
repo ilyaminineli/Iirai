@@ -4,16 +4,16 @@ This is the technical reference for the three released Japanese voicebanks. Use 
 
 ## Generation 1 — イーライ (Iirai)
 
-| Field | Specification |
-|---|---|
-| Release | v1.5 |
-| Language | Japanese |
-| Engine | UTAU; the release includes an OpenUtau-ready setup |
-| Recording | CVVC |
-| Subbank | `_C4` |
-| Range | C1–B7 |
-| Release package | `JPN.v_1.5.zip` |
-| Package size | 38,271,335 bytes |
+| Field           | Specification                                      |
+| --------------- | -------------------------------------------------- |
+| Release         | v1.5                                               |
+| Language        | Japanese                                           |
+| Engine          | UTAU; the release includes an OpenUtau-ready setup |
+| Recording       | CVVC                                               |
+| Subbank         | `_C4`                                              |
+| Range           | C1–B7                                              |
+| Release package | `JPN.v_1.5.zip`                                    |
+| Package size    | 38,271,335 bytes                                   |
 
 The v1.5 release notes list a detailed manual, an added Breath sample, an organized voicebank folder, an OpenUtau setup and Moresampler configurations. The release notes do not publish the range endpoints; the `_C4` / C1–B7 mapping in this specification is the maintainer-confirmed project map.
 
@@ -23,21 +23,21 @@ The v1.5 release notes list a detailed manual, an added Breath sample, an organi
 
 ## Generation 2 — 茜音イーライ (Akane Iirai)
 
-| Field | Specification |
-|---|---|
-| Language | Japanese |
-| Engine | UTAU / OpenUtau |
-| Recording | CVVC |
-| Subbanks | Three |
+| Field             | Specification                                                    |
+| ----------------- | ---------------------------------------------------------------- |
+| Language          | Japanese                                                         |
+| Engine            | UTAU / OpenUtau                                                  |
+| Recording         | CVVC                                                             |
+| Subbanks          | Three                                                            |
 | Recommended tempo | 70–120 BPM (retained from the project's earlier technical notes) |
-| Release package | `Akane_Iirai_JPN.zip` |
-| Package size | 105,058,603 bytes |
+| Release package   | `Akane_Iirai_JPN.zip`                                            |
+| Package size      | 105,058,603 bytes                                                |
 
-| Subbank | Range |
-|---|---|
-| `_A3` | G#3–B7 |
-| `_F3` | D#3–G3 |
-| `_C3` | C1–D3 |
+| Subbank | Range  |
+| ------- | ------ |
+| `_A3`   | G#3–B7 |
+| `_F3`   | D#3–G3 |
+| `_C3`   | C1–D3  |
 
 The 2026-03-13 release notes list the three labels `_A3`, `_F3` and `_C3`, improved pronunciation and accent, included resamplers, an OpenUtau-ready setup and refined Moresampler configurations. The endpoints above are the maintainer-confirmed range map.
 
@@ -51,25 +51,25 @@ The 2026-03-13 release notes list the three labels `_A3`, `_F3` and `_C3`, impro
 
 **Released as v3.0 on 2026-10-05.**
 
-| Field | Specification |
-|---|---|
-| Language | Japanese |
-| Engine | UTAU / OpenUtau |
-| Recording | Japanese CVVC |
-| Encoding | Romaji-encoded; CVVC-aliased |
-| Sample format | 44.1kHz / 16-bit |
+| Field                   | Specification                                        |
+| ----------------------- | ---------------------------------------------------- |
+| Language                | Japanese                                             |
+| Engine                  | UTAU / OpenUtau                                      |
+| Recording               | Japanese CVVC                                        |
+| Encoding                | Romaji-encoded; CVVC-aliased                         |
+| Sample format           | 44.1kHz / 16-bit                                     |
 | Approximate sample size | ~500MB (as recorded in the v3.0 generation manifest) |
-| Release package | `AkaneIiraiAkatsuki.zip` |
-| Package size | 139,705,502 bytes |
-| Recommended resamplers | Moresampler / TIPS / WORLDLINE-R |
-| Recommended bass setup | `g-30 MG40 Mb20` |
+| Release package         | `AkaneIiraiAkatsuki.zip`                             |
+| Package size            | 139,705,502 bytes                                    |
+| Recommended resamplers  | Moresampler / TIPS / WORLDLINE-R                     |
+| Recommended bass setup  | `g-30 MG40 Mb20`                                     |
 
-| Subbank | Range |
-|---|---|
-| `_C4` | A#3–B7 |
-| `_G3` | G3–A3 |
-| `_F3` | D3–F#3 |
-| `_C3` | C1–C#3 |
+| Subbank | Range  |
+| ------- | ------ |
+| `_C4`   | A#3–B7 |
+| `_G3`   | G3–A3  |
+| `_F3`   | D3–F#3 |
+| `_C3`   | C1–C#3 |
 
 The release notes confirm four pitch layers, additional samples and consonants, included resamplers, an OpenUtau-ready setup and refined Moresampler configurations. The same four subbank ranges are recorded in `metadata/generations.json` at the v3.0 release tag. The approximate bank-size figure and sample format are also present in that tagged manifest. The 139,705,502-byte figure above is the downloadable ZIP size; it is not the uncompressed bank size.
 
@@ -82,14 +82,14 @@ The release notes confirm four pitch layers, additional samples and consonants, 
 
 The project documentation records the following controls:
 
-| Control | Range | Documented use |
-|---|---:|---|
-| Velocity | 0–200 | Consonant strength |
-| Gender | -100 to 100 | Formant shift |
-| Tone Shift | -36 to 36 | Pitch selection |
-| Breathiness | 0–100 | Added noise |
-| Tension | -200 to 200 | Voice strength |
-| Growl | 0–100 | Guttural effect |
+| Control     |       Range | Documented use     |
+| ----------- | ----------: | ------------------ |
+| Velocity    |       0–200 | Consonant strength |
+| Gender      | -100 to 100 | Formant shift      |
+| Tone Shift  |   -36 to 36 | Pitch selection    |
+| Breathiness |       0–100 | Added noise        |
+| Tension     | -200 to 200 | Voice strength     |
+| Growl       |       0–100 | Guttural effect    |
 
 The release notes confirm Moresampler configuration files for each release, but do not describe every parameter's behaviour in detail. Treat the table as the project's documented control reference, not a guarantee that every bank has an identical configuration.
 

@@ -16,11 +16,11 @@ The original Japanese CVVC voicebank has one subbank:
 
 Japanese CVVC, Romaji-encoded, with CVVC aliases.
 
-| Subbank | Range |
-|---|---|
-| `_A3` | G#3–B7 |
-| `_F3` | D#3–G3 |
-| `_C3` | C1–D3 |
+| Subbank | Range  |
+| ------- | ------ |
+| `_A3`   | G#3–B7 |
+| `_F3`   | D#3–G3 |
+| `_C3`   | C1–D3  |
 
 - Optimum BPM: 70–120
 - TIPS is the primary recommendation when preserving the warm low register is important.
@@ -34,12 +34,12 @@ Japanese CVVC, Romaji-encoded, with CVVC aliases.
 
 Released as v3.0. The bank uses Japanese CVVC with Romaji-encoded aliases.
 
-| Subbank | Range |
-|---|---|
-| `_C4` | A#3–B7 |
-| `_G3` | G3–A3 |
-| `_F3` | D3–F#3 |
-| `_C3` | C1–C#3 |
+| Subbank | Range  |
+| ------- | ------ |
+| `_C4`   | A#3–B7 |
+| `_G3`   | G3–A3  |
+| `_F3`   | D3–F#3 |
+| `_C3`   | C1–C#3 |
 
 The release includes additional samples and consonant releases. Moresampler expressions documented for this release include Breathiness, Tension and Growl.
 

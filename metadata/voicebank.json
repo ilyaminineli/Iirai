@@ -4,10 +4,7 @@
   "voicebank_line": "イーライ",
   "generation": 2,
   "status": "released",
-  "engine": [
-    "UTAU",
-    "OpenUtau"
-  ],
+  "engine": ["UTAU", "OpenUtau"],
   "language": "Japanese",
   "recording_method": "CVVC",
   "encoding": "Romaji",
@@ -23,23 +20,14 @@
     "release_url": "https://github.com/ilyaminineli/Iirai/releases/tag/%E8%8C%9C%E9%9F%B3%E3%82%A4%E3%83%BC%E3%83%A9%E3%82%A4"
   },
   "optimum_bpm": "70-120",
-  "genres": [
-    "dark pop",
-    "industrial",
-    "experimental"
-  ],
+  "genres": ["dark pop", "industrial", "experimental"],
   "features": [
     "consonant clarity",
     "high end",
     "bass",
     "more feminine and queer expression"
   ],
-  "recommended": [
-    "TIPS",
-    "Moresampler",
-    "WORLDLINE-R",
-    "wavtool4vcv"
-  ],
+  "recommended": ["TIPS", "Moresampler", "WORLDLINE-R", "wavtool4vcv"],
   "creator": "Ilya Minin (Eli)",
   "voice_provider": "Ilya Minin (Eli)",
   "illustrator": "Schenchik",
@@ -62,11 +50,7 @@
     },
     "sample_format": "44.1kHz/16-bit",
     "approximate_sample_size": "~500MB",
-    "recommended_resamplers": [
-      "Moresampler",
-      "TIPS",
-      "WORLDLINE-R"
-    ],
+    "recommended_resamplers": ["Moresampler", "TIPS", "WORLDLINE-R"],
     "bass_setup": "g-30 MG40 Mb20",
     "release": {
       "published_at": "2026-10-05",
