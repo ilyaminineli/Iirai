@@ -421,3 +421,110 @@ nav a::after {
     transition: none !important;
   }
 }
+
+/* Reading comfort: larger, calmer long-form text without changing the page grid. */
+:root {
+  --reading-size: 1rem;
+  --reading-leading: 1.82;
+  --reading-measure: 72ch;
+}
+main {
+  font-size: var(--reading-size);
+}
+main p,
+main li,
+main dd,
+main blockquote,
+main figcaption {
+  font-size: 1rem;
+  line-height: var(--reading-leading);
+}
+main p,
+main li {
+  max-width: var(--reading-measure);
+}
+main li + li {
+  margin-top: 0.28rem;
+}
+main p + p {
+  margin-top: 0.8rem;
+}
+main .lead {
+  max-width: 68ch;
+  font-size: 1.12rem;
+  line-height: 1.85;
+}
+main .eyebrow,
+main .caption,
+main .download-meta,
+main .profile-list dt,
+main .revision span,
+main .expression-grid span {
+  line-height: 1.55;
+}
+main .voice-card-body p:not(.eyebrow),
+main .resource-card p,
+main .feature-card p,
+main .gallery-card p,
+main .doc-card p,
+main .media-copy p,
+main .media-card p,
+main .paper-section p {
+  font-size: 1rem;
+  line-height: var(--reading-leading);
+}
+main .spec-table {
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+main .spec-table th {
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+main .spec-table th,
+main .spec-table td {
+  padding: 0.68rem 0.75rem;
+}
+main .profile-list dd {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+main .tag-cloud span,
+main .status-badge {
+  font-size: 0.78rem;
+}
+main .timeline-date {
+  font-size: 0.76rem;
+}
+main .download-meta {
+  font-size: 0.82rem;
+}
+main code {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 760px) {
+  main p,
+  main li,
+  main dd,
+  main blockquote,
+  main figcaption,
+  main .paper-section p,
+  main .voice-card-body p:not(.eyebrow),
+  main .resource-card p,
+  main .feature-card p,
+  main .gallery-card p,
+  main .doc-card p,
+  main .media-copy p,
+  main .media-card p {
+    font-size: 0.98rem;
+    line-height: 1.78;
+  }
+}
+@media (max-width: 480px) {
+  main .spec-table {
+    font-size: 0.88rem;
+  }
+  main .spec-table th {
+    font-size: 0.72rem;
+  }
+}
