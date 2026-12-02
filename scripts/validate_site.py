@@ -58,7 +58,7 @@ for item in manifest_pages:
             errors.append(f"{rel}: x-default expected {default}; got {hreflang.get('x-default')}")
         if not re.search(r'<title>[^<]{5,}</title>', html, re.I):
             errors.append(f"{rel}: missing/empty title")
-        if not re.search(r'<meta\s+name=["\\']description["\\']\s+content=["\\'][^"\\']{50,}["\\']', html, re.I):
+        if not re.search(r'<meta\s+name=["\']description["\']\s+content=["\'][^"\']{50,}["\']', html, re.I):
             errors.append(f"{rel}: missing/short description")
         for href in p.links:
             if href.startswith(("#", "mailto:", "tel:", "data:", "javascript:")): continue
