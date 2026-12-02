@@ -16,12 +16,13 @@ class PageParser(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.links, self.canonicals, self.hreflang = [], [], []
         self.ids, self.lang, self.title, self.desc = set(), None, None, None
+        self.fragments = []
         self.main_ids = []
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if tag == "html": self.lang = a.get("lang")
-        if tag == "a" and a.get("href"): self.links.append(a["href"])
-        if tag in ("img", "audio", "source", "script", "link") and a.get("src"): self.links.append(a["src"])
+        if tag in ("a", "link") and a.get("href"): self.links.append(a["href"])
+        if tag in ("img", "audio", "source", "script") and a.get("src"): self.links.append(a["src"])
         if tag == "link" and a.get("rel") == "canonical": self.canonicals.append(a.get("href"))
         if tag == "link" and a.get("rel") == "alternate" and a.get("hreflang"):
             self.hreflang.append((a["hreflang"], a.get("href")))
@@ -34,6 +35,7 @@ manifest_pages = manifest["pages"]
 for item in manifest_pages:
     for locale, rel in (("en", item["path"]), ("ja", item["ja"])):
         path = ROOT / rel
+        if path.is_dir(): path = path / "index.html"
         if not path.is_file():
             errors.append(f"Missing manifest page: {rel}")
             continue
@@ -61,7 +63,8 @@ for item in manifest_pages:
         if not re.search(r'<meta\s+name=["\']description["\']\s+content=["\'][^"\']{50,}["\']', html, re.I):
             errors.append(f"{rel}: missing/short description")
         for href in p.links:
-            if href.startswith(("#", "mailto:", "tel:", "data:", "javascript:")): continue
+            if href.startswith(("#", "mailto:", "tel:", "data:", "javascript:")):
+                continue
             parsed = urlparse(href)
             if parsed.scheme in ("http", "https"):
                 if parsed.netloc == "ilyaminineli.github.io" and parsed.path.startswith("/Iirai/"):
