@@ -582,3 +582,70 @@ main iframe[title] {
     scroll-behavior: auto;
   }
 }
+
+
+/* Keyboard access and contrast corrections from the accessibility pass. */
+.skip-link {
+  position: fixed;
+  top: 0.65rem;
+  left: 0.65rem;
+  z-index: 1000;
+  display: inline-block;
+  padding: 0.7rem 0.95rem;
+  color: var(--deep);
+  background: var(--paper);
+  border: 2px solid var(--deep);
+  box-shadow: 3px 3px 0 var(--shadow);
+  font-weight: 800;
+  text-decoration: none;
+  transform: translateY(calc(-100% - 1rem));
+}
+.skip-link:focus,
+.skip-link:focus-visible {
+  color: var(--deep);
+  transform: translateY(0);
+}
+html {
+  scroll-padding-top: 9rem;
+}
+#main-content {
+  scroll-margin-top: 9rem;
+}
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid var(--deep);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 2px var(--paper);
+}
+:where(a, button, input, select, textarea, summary, [tabindex]) {
+  scroll-margin-block: 9rem 2rem;
+}
+
+/* WCAG AA contrast for body links and small accent labels on paper surfaces. */
+main p a:not(.button):not(.doc-link),
+main li a:not(.button):not(.doc-link),
+main dd a:not(.button):not(.doc-link),
+main blockquote a:not(.button):not(.doc-link) {
+  color: #8a493f;
+}
+main p a:not(.button):not(.doc-link):hover,
+main li a:not(.button):not(.doc-link):hover,
+main dd a:not(.button):not(.doc-link):hover,
+main blockquote a:not(.button):not(.doc-link):hover {
+  color: var(--deep);
+}
+main .download-label,
+main .revision b,
+main .family-tab strong {
+  color: #8a493f;
+}
+main .section-heading > span {
+  color: #8a5b2a;
+}
+.language-switcher .lang-current {
+  color: #8a493f;
+}
+@media (prefers-reduced-motion: reduce) {
+  .skip-link {
+    transition: none;
+  }
+}
