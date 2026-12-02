@@ -39,7 +39,7 @@
 }
 .language-switcher .lang-current {
   font-weight: 800;
-  color: var(--accent);
+  color: #8a493f;
 }
 .language-switcher .lang-divider {
   color: var(--muted);
