@@ -21,7 +21,10 @@ class PageParser(HTMLParser):
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if tag == "html": self.lang = a.get("lang")
-        if tag in ("a", "link") and a.get("href"): self.links.append(a["href"])
+        if tag in ("a", "link") and a.get("href"):
+            self.links.append(a["href"])
+            if tag == "a" and a["href"].startswith("#"):
+                self.fragments.append(a["href"][1:])
         if tag in ("img", "audio", "source", "script") and a.get("src"): self.links.append(a["src"])
         if tag == "link" and a.get("rel") == "canonical": self.canonicals.append(a.get("href"))
         if tag == "link" and a.get("rel") == "alternate" and a.get("hreflang"):
@@ -43,6 +46,8 @@ for item in manifest_pages:
         p = PageParser(); p.feed(html)
         pages[rel] = (html, p)
         if not p.lang: errors.append(f"{rel}: missing html lang")
+        expected_lang = "ja" if rel.startswith("ja") else "en"
+        if p.lang != expected_lang: errors.append(f"{rel}: html lang must be {expected_lang}; got {p.lang}")
         expected = SITE + ("" if rel == "index.html" else ("ja/" if rel == "ja/" else rel))
         if len(p.canonicals) != 1 or p.canonicals[0] != expected:
             errors.append(f"{rel}: canonical expected exactly once as {expected}; got {p.canonicals}")
@@ -62,6 +67,9 @@ for item in manifest_pages:
             errors.append(f"{rel}: missing/empty title")
         if not re.search(r'<meta\s+name=["\']description["\']\s+content=["\'][^"\']{50,}["\']', html, re.I):
             errors.append(f"{rel}: missing/short description")
+        for fragment in p.fragments:
+            if fragment and fragment not in p.ids:
+                errors.append(f"{rel}: missing in-page fragment #{fragment}")
         for href in p.links:
             if href.startswith(("#", "mailto:", "tel:", "data:", "javascript:")):
                 continue
