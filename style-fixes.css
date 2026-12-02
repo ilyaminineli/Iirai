@@ -703,3 +703,23 @@ main .eyebrow,
 .profile-list dt {
   color: #5b4a3f;
 }
+
+/* Responsive homepage: prevent grid and long bilingual heading overflow. */
+@media (max-width: 760px) {
+  .home-hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .home-hero-copy,
+  .home-hero-art {
+    min-width: 0;
+  }
+}
+@media (max-width: 480px) {
+  .home-hero h1 {
+    font-size: clamp(1.65rem, 8vw, 2.3rem);
+  }
+  .home-hero .lead {
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+}
