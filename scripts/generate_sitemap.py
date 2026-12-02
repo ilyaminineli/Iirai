@@ -42,6 +42,6 @@ tree.write(buffer, encoding="utf-8", xml_declaration=True)
 pretty = buffer.getvalue().decode("utf-8")
 import xml.dom.minidom
 pretty = xml.dom.minidom.parseString(pretty).toprettyxml(indent="  ", encoding="utf-8").decode("utf-8")
-pretty = "\\n".join(line for line in pretty.splitlines() if line.strip()) + "\\n"
+pretty = "\n".join(line for line in pretty.splitlines() if line.strip()) + "\n"
 (ROOT / "sitemap.xml").write_text(pretty, encoding="utf-8")
 print(f"Generated sitemap.xml: {len(manifest['pages']) * len(manifest['locales'])} URLs")
