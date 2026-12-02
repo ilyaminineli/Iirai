@@ -17,7 +17,8 @@ for (const [profile, viewport] of [
   ["desktop", { width: 1440, height: 960 }],
   ["mobile", { width: 390, height: 844 }]
 ]) {
-  const page = await browser.newPage({ viewport, deviceScaleFactor: profile === "mobile" ? 2 : 1 });
+  const context = await browser.newContext({ viewport, deviceScaleFactor: profile === "mobile" ? 2 : 1 });
+  const page = await context.newPage();
   for (const relative of paths) {
     const url = relative === "index.html" ? base + "/" : relative === "ja/" ? base + "/ja/" : base + "/" + relative;
     const response = await page.goto(url, { waitUntil: "networkidle", timeout: 45000 }).catch(async (error) => {
@@ -73,7 +74,7 @@ for (const [profile, viewport] of [
     }
     summary.push({ profile, path: relative, title: result.title, horizontalOverflow: result.overflow, axeViolations: axe.violations.length });
   }
-  await page.close();
+  await context.close();
 }
 await browser.close();
 
