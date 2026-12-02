@@ -38,8 +38,9 @@ for page in manifest["pages"]:
 tree = ElementTree(urlset)
 from io import BytesIO
 buffer = BytesIO()
-tree.write(buffer, encoding="utf-8", xml_declaration=True)
-pretty = buffer.getvalue().decode("utf-8")
+tree.write(buffer, encoding="utf-8", xml_declaration=True, short_empty_elements=True)
+raw = buffer.getvalue().decode("utf-8").replace(" />", " />")
+pretty = raw
 import xml.dom.minidom
 pretty = xml.dom.minidom.parseString(pretty).toprettyxml(indent="  ", encoding="utf-8").decode("utf-8")
 pretty = "\n".join(line for line in pretty.splitlines() if line.strip()) + "\n"
