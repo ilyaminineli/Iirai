@@ -41,12 +41,12 @@ for item in manifest_pages:
         p = PageParser(); p.feed(html)
         pages[rel] = (html, p)
         if not p.lang: errors.append(f"{rel}: missing html lang")
-        expected = SITE + ("" if rel in ("index.html", "ja/index.html") else rel)
+        expected = SITE + ("" if rel == "index.html" else ("ja/" if rel == "ja/" else rel))
         if len(p.canonicals) != 1 or p.canonicals[0] != expected:
             errors.append(f"{rel}: canonical expected exactly once as {expected}; got {p.canonicals}")
         expected_hrefs = {
             "en": SITE + ("" if item["path"] == "index.html" else item["path"]),
-            "ja": SITE + ("" if item["ja"] == "ja/index.html" else item["ja"])
+            "ja": SITE + ("ja/" if item["ja"] == "ja/" else item["ja"])
         }
         hreflang = {}
         for code, href in p.hreflang: hreflang.setdefault(code, []).append(href)
@@ -94,7 +94,7 @@ try:
     if len(locs) != len(set(locs)): errors.append("sitemap contains duplicate <loc> entries")
     for item in manifest_pages:
         for rel in (item["path"], item["ja"]):
-            expected = SITE + ("" if rel in ("index.html", "ja/index.html") else rel)
+            expected = SITE + ("" if rel == "index.html" else ("ja/" if rel == "ja/" else rel))
             if expected not in locs: errors.append(f"sitemap missing {expected}")
     for node in root.findall("sm:url", ns):
         loc = node.findtext("sm:loc", namespaces=ns)
@@ -103,7 +103,7 @@ try:
         record = next((i for i in manifest_pages if i["path"] == (page_rel or "index.html") or i["ja"] == page_rel), None)
         if record:
             en = SITE + ("" if record["path"] == "index.html" else record["path"])
-            ja = SITE + ("" if record["ja"] == "ja/index.html" else record["ja"])
+            ja = SITE + ("ja/" if record["ja"] == "ja/" else record["ja"])
             default = en
             for pair in (("en", en), ("ja", ja), ("x-default", default)):
                 if pair not in alternates: errors.append(f"sitemap {loc} missing alternate {pair}")
