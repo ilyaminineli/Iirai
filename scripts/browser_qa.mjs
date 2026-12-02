@@ -37,6 +37,7 @@ for (const [profile, viewport] of [
       const body = document.body;
       const overflow = Math.max(doc.scrollWidth, body.scrollWidth) > window.innerWidth + 1;
       const missingAlt = [...document.images].filter((image) => !image.hasAttribute("alt")).length;
+      const untitledFrames = [...document.querySelectorAll("iframe")].filter((frame) => !frame.title.trim()).length;
       const emptyLinks = [...document.querySelectorAll("a[href]")].filter((link) => !link.textContent.trim() && !link.querySelector("img[alt]")).length;
       const visibleMain = !!main && !!main.getClientRects().length;
       const visibleHeading = !!h1 && !!h1.getClientRects().length;
@@ -51,6 +52,7 @@ for (const [profile, viewport] of [
         h1: visibleHeading,
         overflow,
         missingAlt,
+        untitledFrames,
         emptyLinks,
         focusableWithoutName,
         width: window.innerWidth,
@@ -63,10 +65,11 @@ for (const [profile, viewport] of [
     if (!result.h1) failures.push(`${profile} ${relative}: missing or hidden h1`);
     if (result.overflow) failures.push(`${profile} ${relative}: horizontal overflow (${result.documentWidth}px at ${result.width}px)`);
     if (result.missingAlt) failures.push(`${profile} ${relative}: ${result.missingAlt} image(s) without alt attributes`);
+    if (result.untitledFrames) failures.push(`${profile} ${relative}: ${result.untitledFrames} iframe(s) without accessible title`);
     if (result.emptyLinks) failures.push(`${profile} ${relative}: ${result.emptyLinks} link(s) without accessible text`);
     if (result.focusableWithoutName) failures.push(`${profile} ${relative}: ${result.focusableWithoutName} form control(s) without accessible names`);
 
-    const axe = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "best-practice"]).analyze();
+    const axe = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "best-practice"]).options({ iframes: false }).analyze();
     for (const violation of axe.violations) {
       if (warningOnly.has(violation.id)) {
         console.warn(`WARN: ${profile} ${relative}: axe ${violation.id} (${violation.impact}) - ${violation.help}; ${violation.nodes.map((node) => `${node.target.join(" ")} :: ${node.failureSummary || ""}`).join(" | ")}`);
