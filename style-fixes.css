@@ -661,3 +661,75 @@ main .spec-table td {
   overflow-wrap: anywhere;
   vertical-align: top;
 }
+
+/* Narrow-screen content sizing and contrast refinements from browser QA. */
+@media (max-width: 480px) {
+  .home-hero {
+    grid-template-columns: minmax(0, 1fr);
+    min-width: 0;
+    padding: 0.75rem;
+  }
+  .home-hero-copy,
+  .home-hero-art {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .home-hero h1 {
+    font-size: clamp(1.8rem, 9vw, 2.6rem);
+    overflow-wrap: anywhere;
+  }
+  .home-hero .lead {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+  .home-hero-art img {
+    width: min(100%, 280px);
+  }
+}
+/* Ensure text placed over the warm paper surface has AA-level contrast. */
+.home-hero h1 em,
+.home-hero h1,
+.page-intro h1,
+.timeline-content h3 {
+  color: #7a3f35;
+}
+.section-heading h2 {
+  color: #3d587b;
+}
+.site-subtitle,
+main .eyebrow,
+.revision span,
+.download-meta,
+.profile-list dt {
+  color: #5b4a3f;
+}
+
+/* Responsive homepage: prevent grid and long bilingual heading overflow. */
+@media (max-width: 760px) {
+  .home-hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .home-hero-copy,
+  .home-hero-art {
+    min-width: 0;
+  }
+}
+@media (max-width: 480px) {
+  .home-hero h1 {
+    font-size: clamp(1.65rem, 8vw, 2.3rem);
+  }
+  .home-hero .lead {
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+}
+
+/* WCAG AA contrast for text on the lavender active/released markers. */
+.revision.next b,
+.family-tab.active strong {
+  color: #542b24;
+}
+.revision.next span,
+.family-tab.active span {
+  color: #30243d;
+}

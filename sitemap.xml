@@ -1,6 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<?xml version="1.0" encoding="utf-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://ilyaminineli.github.io/Iirai/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://ilyaminineli.github.io/Iirai/" />
@@ -50,6 +49,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ilyaminineli.github.io/Iirai/akane-iirai-akatsuki.html" />
   </url>
   <url>
+    <loc>https://ilyaminineli.github.io/Iirai/info.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ilyaminineli.github.io/Iirai/info.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ilyaminineli.github.io/Iirai/ja/info.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ilyaminineli.github.io/Iirai/info.html" />
+  </url>
+  <url>
+    <loc>https://ilyaminineli.github.io/Iirai/ja/info.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ilyaminineli.github.io/Iirai/info.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ilyaminineli.github.io/Iirai/ja/info.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ilyaminineli.github.io/Iirai/info.html" />
+  </url>
+  <url>
     <loc>https://ilyaminineli.github.io/Iirai/character.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://ilyaminineli.github.io/Iirai/character.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://ilyaminineli.github.io/Iirai/ja/character.html" />
@@ -62,16 +73,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ilyaminineli.github.io/Iirai/character.html" />
   </url>
   <url>
-    <loc>https://ilyaminineli.github.io/Iirai/info.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ilyaminineli.github.io/Iirai/info.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://ilyaminineli.github.io/Iirai/ja/info.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ilyaminineli.github.io/Iirai/info.html" />
+    <loc>https://ilyaminineli.github.io/Iirai/history.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ilyaminineli.github.io/Iirai/history.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ilyaminineli.github.io/Iirai/ja/history.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ilyaminineli.github.io/Iirai/history.html" />
   </url>
   <url>
-    <loc>https://ilyaminineli.github.io/Iirai/ja/info.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ilyaminineli.github.io/Iirai/info.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://ilyaminineli.github.io/Iirai/ja/info.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ilyaminineli.github.io/Iirai/info.html" />
+    <loc>https://ilyaminineli.github.io/Iirai/ja/history.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ilyaminineli.github.io/Iirai/history.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ilyaminineli.github.io/Iirai/ja/history.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ilyaminineli.github.io/Iirai/history.html" />
   </url>
   <url>
     <loc>https://ilyaminineli.github.io/Iirai/music.html</loc>
@@ -98,6 +109,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ilyaminineli.github.io/Iirai/resources.html" />
   </url>
   <url>
+    <loc>https://ilyaminineli.github.io/Iirai/download.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ilyaminineli.github.io/Iirai/download.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ilyaminineli.github.io/Iirai/ja/download.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ilyaminineli.github.io/Iirai/download.html" />
+  </url>
+  <url>
+    <loc>https://ilyaminineli.github.io/Iirai/ja/download.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ilyaminineli.github.io/Iirai/download.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ilyaminineli.github.io/Iirai/ja/download.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ilyaminineli.github.io/Iirai/download.html" />
+  </url>
+  <url>
     <loc>https://ilyaminineli.github.io/Iirai/technical.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://ilyaminineli.github.io/Iirai/technical.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://ilyaminineli.github.io/Iirai/ja/technical.html" />
@@ -108,18 +131,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ilyaminineli.github.io/Iirai/technical.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://ilyaminineli.github.io/Iirai/ja/technical.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ilyaminineli.github.io/Iirai/technical.html" />
-  </url>
-  <url>
-    <loc>https://ilyaminineli.github.io/Iirai/usage.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ilyaminineli.github.io/Iirai/usage.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://ilyaminineli.github.io/Iirai/ja/usage.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ilyaminineli.github.io/Iirai/usage.html" />
-  </url>
-  <url>
-    <loc>https://ilyaminineli.github.io/Iirai/ja/usage.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ilyaminineli.github.io/Iirai/usage.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://ilyaminineli.github.io/Iirai/ja/usage.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ilyaminineli.github.io/Iirai/usage.html" />
   </url>
   <url>
     <loc>https://ilyaminineli.github.io/Iirai/terms.html</loc>
@@ -134,16 +145,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ilyaminineli.github.io/Iirai/terms.html" />
   </url>
   <url>
-    <loc>https://ilyaminineli.github.io/Iirai/history.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ilyaminineli.github.io/Iirai/history.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://ilyaminineli.github.io/Iirai/ja/history.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ilyaminineli.github.io/Iirai/history.html" />
+    <loc>https://ilyaminineli.github.io/Iirai/usage.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ilyaminineli.github.io/Iirai/usage.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ilyaminineli.github.io/Iirai/ja/usage.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ilyaminineli.github.io/Iirai/usage.html" />
   </url>
   <url>
-    <loc>https://ilyaminineli.github.io/Iirai/ja/history.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ilyaminineli.github.io/Iirai/history.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://ilyaminineli.github.io/Iirai/ja/history.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ilyaminineli.github.io/Iirai/history.html" />
+    <loc>https://ilyaminineli.github.io/Iirai/ja/usage.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ilyaminineli.github.io/Iirai/usage.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ilyaminineli.github.io/Iirai/ja/usage.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ilyaminineli.github.io/Iirai/usage.html" />
   </url>
   <url>
     <loc>https://ilyaminineli.github.io/Iirai/changelog.html</loc>
@@ -168,17 +179,5 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ilyaminineli.github.io/Iirai/contact.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://ilyaminineli.github.io/Iirai/ja/contact.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ilyaminineli.github.io/Iirai/contact.html" />
-  </url>
-  <url>
-    <loc>https://ilyaminineli.github.io/Iirai/download.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ilyaminineli.github.io/Iirai/download.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://ilyaminineli.github.io/Iirai/ja/download.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ilyaminineli.github.io/Iirai/download.html" />
-  </url>
-  <url>
-    <loc>https://ilyaminineli.github.io/Iirai/ja/download.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ilyaminineli.github.io/Iirai/download.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://ilyaminineli.github.io/Iirai/ja/download.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ilyaminineli.github.io/Iirai/download.html" />
   </url>
 </urlset>

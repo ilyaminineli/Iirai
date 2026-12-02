@@ -1,0 +1,85 @@
+{
+  "site": "https://ilyaminineli.github.io/Iirai",
+  "defaultLocale": "en",
+  "locales": [
+    "en",
+    "ja"
+  ],
+  "pages": [
+    {
+      "path": "index.html",
+      "ja": "ja/",
+      "priority": "1.0"
+    },
+    {
+      "path": "iirai.html",
+      "ja": "ja/iirai.html",
+      "priority": "0.8"
+    },
+    {
+      "path": "akane-iirai.html",
+      "ja": "ja/akane-iirai.html",
+      "priority": "0.8"
+    },
+    {
+      "path": "akane-iirai-akatsuki.html",
+      "ja": "ja/akane-iirai-akatsuki.html",
+      "priority": "0.8"
+    },
+    {
+      "path": "info.html",
+      "ja": "ja/info.html",
+      "priority": "0.8"
+    },
+    {
+      "path": "character.html",
+      "ja": "ja/character.html",
+      "priority": "0.7"
+    },
+    {
+      "path": "history.html",
+      "ja": "ja/history.html",
+      "priority": "0.7"
+    },
+    {
+      "path": "music.html",
+      "ja": "ja/music.html",
+      "priority": "0.7"
+    },
+    {
+      "path": "resources.html",
+      "ja": "ja/resources.html",
+      "priority": "0.6"
+    },
+    {
+      "path": "download.html",
+      "ja": "ja/download.html",
+      "priority": "0.8"
+    },
+    {
+      "path": "technical.html",
+      "ja": "ja/technical.html",
+      "priority": "0.6"
+    },
+    {
+      "path": "terms.html",
+      "ja": "ja/terms.html",
+      "priority": "0.4"
+    },
+    {
+      "path": "usage.html",
+      "ja": "ja/usage.html",
+      "priority": "0.6"
+    },
+    {
+      "path": "changelog.html",
+      "ja": "ja/changelog.html",
+      "priority": "0.4"
+    },
+    {
+      "path": "contact.html",
+      "ja": "ja/contact.html",
+      "priority": "0.4"
+    }
+  ]
+}
