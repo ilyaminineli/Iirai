@@ -61,5 +61,5 @@ for page in manifest["pages"]:
             "  </url>",
         ])
 lines.append("</urlset>")
-(ROOT / "sitemap.xml").write_text("\\n".join(lines) + "\\n", encoding="utf-8")
+(ROOT / "sitemap.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
 print(f"Generated sitemap.xml: {len(manifest['pages']) * len(manifest['locales'])} URLs")
