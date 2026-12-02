@@ -649,3 +649,15 @@ main .section-heading > span {
     transition: none;
   }
 }
+
+
+/* Keep specification tables readable without forcing narrow screens to scroll sideways. */
+main .spec-table {
+  width: 100%;
+  table-layout: fixed;
+}
+main .spec-table th,
+main .spec-table td {
+  overflow-wrap: anywhere;
+  vertical-align: top;
+}
