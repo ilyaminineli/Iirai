@@ -35,15 +35,31 @@ for page in manifest["pages"]:
         SubElement(url, xns + "link", {
             "rel": "alternate", "hreflang": "x-default", "href": default_url
         })
-tree = ElementTree(urlset)
-from io import BytesIO
-buffer = BytesIO()
-tree.write(buffer, encoding="utf-8", xml_declaration=True)
-pretty = buffer.getvalue().decode("utf-8")
-# Match the committed file's readable XHTML empty-element formatting.
-pretty = pretty.replace('href=" />', 'href=" />')
-import re
-pretty = re.sub(r'(<xhtml:link[^>]*?)(/>)', r'\1 />', pretty)
-pretty = "\n".join(line for line in pretty.splitlines() if line.strip()) + "\n"
-(ROOT / "sitemap.xml").write_text(pretty, encoding="utf-8")
+# Use explicit XML serialization so the committed sitemap is stable across Python versions.
+lines = ['<?xml version="1.0" encoding="utf-8"?>',
+         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+for page in manifest["pages"]:
+    variants = {"en": page["path"], "ja": page["ja"]}
+    urls = {
+        "en": site + ("/" if variants["en"] == "index.html" else "/" + variants["en"]),
+        "ja": site + ("/ja/" if variants["ja"] == "ja/" else "/" + variants["ja"]),
+    }
+    for locale in manifest["locales"]:
+        relative = variants[locale]
+        target = ROOT / relative
+        if target.is_dir():
+            target = target / "index.html"
+        if not target.is_file():
+            raise SystemExit(f"Manifest page does not exist: {relative}")
+        loc = urls[locale]
+        lines.extend([
+            "  <url>",
+            f"    <loc>{loc}</loc>",
+            f'    <xhtml:link rel="alternate" hreflang="en" href="{urls["en"]}" />',
+            f'    <xhtml:link rel="alternate" hreflang="ja" href="{urls["ja"]}" />',
+            f'    <xhtml:link rel="alternate" hreflang="x-default" href="{urls[manifest["defaultLocale"]]}" />',
+            "  </url>",
+        ])
+lines.append("</urlset>")
+(ROOT / "sitemap.xml").write_text("\\n".join(lines) + "\\n", encoding="utf-8")
 print(f"Generated sitemap.xml: {len(manifest['pages']) * len(manifest['locales'])} URLs")
