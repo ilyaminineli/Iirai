@@ -41,7 +41,7 @@ for item in manifest_pages:
         p = PageParser(); p.feed(html)
         pages[rel] = (html, p)
         if not p.lang: errors.append(f"{rel}: missing html lang")
-        expected = SITE + ("" if rel == "index.html" else rel)
+        expected = SITE + ("" if rel in ("index.html", "ja/index.html") else rel)
         if len(p.canonicals) != 1 or p.canonicals[0] != expected:
             errors.append(f"{rel}: canonical expected exactly once as {expected}; got {p.canonicals}")
         expected_hrefs = {
@@ -94,7 +94,7 @@ try:
     if len(locs) != len(set(locs)): errors.append("sitemap contains duplicate <loc> entries")
     for item in manifest_pages:
         for rel in (item["path"], item["ja"]):
-            expected = SITE + ("" if rel == "index.html" else rel)
+            expected = SITE + ("" if rel in ("index.html", "ja/index.html") else rel)
             if expected not in locs: errors.append(f"sitemap missing {expected}")
     for node in root.findall("sm:url", ns):
         loc = node.findtext("sm:loc", namespaces=ns)
