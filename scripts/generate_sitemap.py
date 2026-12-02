@@ -17,19 +17,21 @@ for page in manifest["pages"]:
     variants = {"en": page["path"], "ja": page["ja"]}
     for locale, relative in variants.items():
         page_path = ROOT / relative
+        if page_path.is_dir():
+            page_path = page_path / "index.html"
         if not page_path.is_file():
             raise SystemExit(f"Manifest page does not exist: {relative}")
-        canonical_url = site + ("/" if relative in ("index.html", "ja/index.html") else "/" + relative)
+        canonical_url = site + ("/" if relative == "index.html" else ("/ja/" if relative == "ja/" else "/" + relative))
         url = SubElement(urlset, ns + "url")
         SubElement(url, ns + "loc").text = canonical_url
         for lang in manifest["locales"]:
             href = variants[lang]
-            href_url = site + ("/" if href in ("index.html", "ja/index.html") else "/" + href)
+            href_url = site + ("/" if href == "index.html" else ("/ja/" if href == "ja/" else "/" + href))
             SubElement(url, xns + "link", {
                 "rel": "alternate", "hreflang": lang, "href": href_url
             })
         default = variants[manifest["defaultLocale"]]
-        default_url = site + ("/" if default in ("index.html", "ja/index.html") else "/" + default)
+        default_url = site + ("/" if default == "index.html" else ("/ja/" if default == "ja/" else "/" + default))
         SubElement(url, xns + "link", {
             "rel": "alternate", "hreflang": "x-default", "href": default_url
         })
