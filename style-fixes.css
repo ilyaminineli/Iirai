@@ -723,3 +723,13 @@ main .eyebrow,
     word-break: normal;
   }
 }
+
+/* WCAG AA contrast for text on the lavender active/released markers. */
+.revision.next b,
+.family-tab.active strong {
+  color: #542b24;
+}
+.revision.next span,
+.family-tab.active span {
+  color: #30243d;
+}
