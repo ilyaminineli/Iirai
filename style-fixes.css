@@ -529,9 +529,17 @@ main code {
   }
 }
 
-
 /* Accessibility and reading refinements: preserve the paper-based visual language. */
-:where(a, button, input, select, textarea, audio, iframe, [tabindex]):focus-visible {
+:where(
+  a,
+  button,
+  input,
+  select,
+  textarea,
+  audio,
+  iframe,
+  [tabindex]
+):focus-visible {
   outline: 3px solid #3f3150;
   outline-offset: 3px;
 }
@@ -582,7 +590,6 @@ main iframe[title] {
     scroll-behavior: auto;
   }
 }
-
 
 /* Keyboard access and contrast corrections from the accessibility pass. */
 .skip-link {
@@ -649,7 +656,6 @@ main .section-heading > span {
     transition: none;
   }
 }
-
 
 /* Keep specification tables readable without forcing narrow screens to scroll sideways. */
 main .spec-table {

@@ -1,10 +1,7 @@
 {
   "site": "https://ilyaminineli.github.io/Iirai",
   "defaultLocale": "en",
-  "locales": [
-    "en",
-    "ja"
-  ],
+  "locales": ["en", "ja"],
   "pages": [
     {
       "path": "index.html",
