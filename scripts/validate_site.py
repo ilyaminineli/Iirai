@@ -46,7 +46,7 @@ for item in manifest_pages:
             errors.append(f"{rel}: canonical expected exactly once as {expected}; got {p.canonicals}")
         expected_hrefs = {
             "en": SITE + ("" if item["path"] == "index.html" else item["path"]),
-            "ja": SITE + (item["ja"])
+            "ja": SITE + ("" if item["ja"] == "ja/index.html" else item["ja"])
         }
         hreflang = {}
         for code, href in p.hreflang: hreflang.setdefault(code, []).append(href)
@@ -103,7 +103,7 @@ try:
         record = next((i for i in manifest_pages if i["path"] == (page_rel or "index.html") or i["ja"] == page_rel), None)
         if record:
             en = SITE + ("" if record["path"] == "index.html" else record["path"])
-            ja = SITE + record["ja"]
+            ja = SITE + ("" if record["ja"] == "ja/index.html" else record["ja"])
             default = en
             for pair in (("en", en), ("ja", ja), ("x-default", default)):
                 if pair not in alternates: errors.append(f"sitemap {loc} missing alternate {pair}")
