@@ -1,0 +1,22 @@
+name: Static site validation
+on:
+  push:
+    branches: [main, seo-validation-sitemap-qa]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Generate sitemap
+        run: python scripts/generate_sitemap.py
+      - name: Validate links and metadata
+        run: python scripts/validate_site.py
+      - name: Verify generated sitemap is committed
+        run: git diff --exit-code -- sitemap.xml
