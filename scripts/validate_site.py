@@ -34,6 +34,7 @@ class PageParser(HTMLParser):
         pass
 
 pages = {}
+seen_titles, seen_descriptions = {}, {}
 manifest_pages = manifest["pages"]
 for item in manifest_pages:
     for locale, rel in (("en", item["path"]), ("ja", item["ja"])):
@@ -63,10 +64,22 @@ for item in manifest_pages:
         default = expected_hrefs["en"]
         if hreflang.get("x-default") != [default]:
             errors.append(f"{rel}: x-default expected {default}; got {hreflang.get('x-default')}")
-        if not re.search(r'<title>[^<]{5,}</title>', html, re.I):
+        title_match = re.search(r'<title>([^<]{5,})</title>', html, re.I)
+        description_match = re.search(r'<meta\s+name=["\']description["\']\s+content=["\']([^"\']{50,})["\']', html, re.I)
+        if not title_match:
             errors.append(f"{rel}: missing/empty title")
-        if not re.search(r'<meta\s+name=["\']description["\']\s+content=["\'][^"\']{50,}["\']', html, re.I):
+        else:
+            title = title_match.group(1).strip()
+            if title in seen_titles:
+                errors.append(f"{rel}: duplicate title also used by {seen_titles[title]}")
+            seen_titles[title] = rel
+        if not description_match:
             errors.append(f"{rel}: missing/short description")
+        else:
+            description = description_match.group(1).strip()
+            if description in seen_descriptions:
+                errors.append(f"{rel}: duplicate description also used by {seen_descriptions[description]}")
+            seen_descriptions[description] = rel
         for fragment in p.fragments:
             if fragment and fragment not in p.ids:
                 errors.append(f"{rel}: missing in-page fragment #{fragment}")
