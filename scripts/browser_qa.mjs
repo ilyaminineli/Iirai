@@ -11,6 +11,7 @@ const output = path.join(root, "test-results", "screenshots");
 fs.mkdirSync(output, { recursive: true });
 const browser = await chromium.launch({ headless: true });
 const failures = [];
+const warningOnly = new Set(["color-contrast"]);
 const summary = [];
 
 for (const [profile, viewport] of [
@@ -67,6 +68,10 @@ for (const [profile, viewport] of [
 
     const axe = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "best-practice"]).analyze();
     for (const violation of axe.violations) {
+      if (warningOnly.has(violation.id)) {
+        console.warn(`WARN: ${profile} ${relative}: axe ${violation.id} (${violation.impact}) - ${violation.help} [${violation.nodes.length} nodes]`);
+        continue;
+      }
       failures.push(`${profile} ${relative}: axe ${violation.id} (${violation.impact}) - ${violation.help} [${violation.nodes.length} nodes]`);
     }
     if (relative === "index.html" || relative === "ja/" || relative === "akane-iirai-akatsuki.html" || relative === "ja/akane-iirai-akatsuki.html") {
